@@ -4290,18 +4290,18 @@
   },
   "porData": {
     "2026-12-01": {
-      "rotulo": "Terça 1/12 — 🚴 Bike 3×6 ritmo de prova + 🏊 Natação longa 1.800 com roupa · bike na revisão",
-      "sessao": "🚴🏊",
+      "rotulo": "Terça 1/12 — 🏊 Natação longa 1.800 com roupa · bike na revisão (a bike foi para segunda)",
+      "sessao": "🏊",
       "meta": {
-        "kcal": 3035,
+        "kcal": 2780,
         "p": 238
       },
       "refeicoes": [
         {
           "id": "pre_treino",
-          "nome": "Pré-treino",
+          "nome": "Café cedo (opcional: sem bike hoje)",
           "hora": "05h00",
-          "opcional": false,
+          "opcional": true,
           "obrigatorio": false,
           "opcoes": [
             {
@@ -4382,7 +4382,7 @@
         },
         {
           "id": "pos_treino",
-          "nome": "Café da manhã (pós-treino)",
+          "nome": "Café da manhã",
           "hora": "07h00",
           "opcional": false,
           "obrigatorio": false,
@@ -4938,8 +4938,8 @@
       ]
     },
     "2026-12-02": {
-      "rotulo": "Quarta 2/12 — 📏 Bioimpedância em jejum · ponte + prancha · 🏊 Natação com roupa 1.500",
-      "sessao": "📏🏋️🏊",
+      "rotulo": "Quarta 2/12 — 📏 Bioimpedância em jejum · 🏊 Natação com roupa 1.500",
+      "sessao": "📏🏊",
       "meta": {
         "kcal": 2848,
         "p": 220

@@ -76,14 +76,42 @@ por = {}
 
 # ---------- Ter 01 ----------
 ter = copy.deepcopy(dias["ter"])
-ter["rotulo"] = "Terça 1/12 — 🚴 Bike 3×6 ritmo de prova + 🏊 Natação longa 1.800 com roupa · bike na revisão"
-ter["meta"] = dict(dias["ter"]["meta"])  # cardápio igual; a meta-padrão inclui o lanche opcional
+# A bike de terça foi adiantada para seg 30/11 (feriado, academia fechada
+# até 8h): terça fica só com a natação. O pré-treino das 5h vira opcional e
+# sai da meta; o café da manhã segue igual.
+ter["rotulo"] = "Terça 1/12 — 🏊 Natação longa 1.800 com roupa · bike na revisão (a bike foi para segunda)"
+ter["sessao"] = "🏊"
+pre_ter = ref(ter, "pre_treino")
+pre_ter["nome"] = "Café cedo (opcional: sem bike hoje)"
+pre_ter["opcional"] = True
+ref(ter, "pos_treino")["nome"] = "Café da manhã"
+media_pre = sum(o["kcal_plano"] for o in pre_ter["opcoes"]) / len(pre_ter["opcoes"])
+ter["meta"] = {"kcal": int(round(dias["ter"]["meta"]["kcal"] - media_pre, -1)), "p": dias["ter"]["meta"]["p"]}
 por["2026-12-01"] = ter
+
+# ---------- Seg 30/11 (plano de novembro): bike adiantada ----------
+# Cardápio de segunda de novembro, com o pré-treino e o café da manhã de
+# dia de bike (os da terça de dezembro), que dão os ~250 kcal a mais do pedal.
+ARQ_NOV = RAIZ / "dados" / "plano-2026-11.json"
+nov = json.loads(ARQ_NOV.read_text())
+seg = copy.deepcopy(nov["dias"]["seg"])
+seg["rotulo"] = "Segunda 30/11 (feriado) — 🚴 Bike 3×6 ritmo de prova + ponte e prancha em casa"
+seg["sessao"] = "🚴"
+seg["refeicoes"] = [copy.deepcopy(ref(dias["ter"], r["id"])) if r["id"] in ("pre_treino", "pos_treino") else r
+                    for r in seg["refeicoes"]]
+ref(seg, "pos_treino")["nome"] = "Café da manhã (pós-bike)"
+ref(seg, "almoco")["nome"] = "Almoço (em casa, feriado)"
+extra = sum(sum(o["kcal_plano"] for o in ref(seg, rid)["opcoes"]) / 3 - sum(o["kcal_plano"] for o in ref(nov["dias"]["seg"], rid)["opcoes"]) / 3
+            for rid in ("pre_treino", "pos_treino"))
+seg["meta"] = {"kcal": int(round(nov["dias"]["seg"]["meta"]["kcal"] + extra, -1)), "p": meta(seg)["p"] + (nov["dias"]["seg"]["meta"]["p"] - meta(nov["dias"]["seg"])["p"])}
+nov.setdefault("porData", {})["2026-11-30"] = seg
+ARQ_NOV.write_text(json.dumps(nov, ensure_ascii=False, indent=2) + "\n")
+print("2026-11-30", seg["meta"], "|", seg["rotulo"])
 
 # ---------- Qua 02: bioimpedância ----------
 qua = copy.deepcopy(dias["qua"])
-qua["rotulo"] = "Quarta 2/12 — 📏 Bioimpedância em jejum · ponte + prancha · 🏊 Natação com roupa 1.500"
-qua["sessao"] = "📏🏋️🏊"
+qua["rotulo"] = "Quarta 2/12 — 📏 Bioimpedância em jejum · 🏊 Natação com roupa 1.500"
+qua["sessao"] = "📏🏊"
 pre = ref(qua, "pre_treino")
 # O app não mostra nota por refeição: a instrução vai no nome e na hora.
 pre["nome"] = "Pré-treino — só DEPOIS da bio (jejum, bexiga vazia, sem café antes)"

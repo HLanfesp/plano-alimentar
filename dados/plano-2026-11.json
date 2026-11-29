@@ -6145,6 +6145,655 @@
           ]
         }
       ]
+    },
+    "2026-11-30": {
+      "rotulo": "Segunda 30/11 (feriado) — 🚴 Bike 3×6 ritmo de prova + ponte e prancha em casa",
+      "sessao": "🚴",
+      "meta": {
+        "kcal": 3000,
+        "p": 239
+      },
+      "refeicoes": [
+        {
+          "id": "pre_treino",
+          "nome": "Pré-treino",
+          "hora": "05h00",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "kcal_plano": 264,
+              "p_plano": 6,
+              "itens": [
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana"
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 30
+                },
+                {
+                  "alimento": "mel",
+                  "g": 15,
+                  "rotulo": "mel (15 g)"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "kcal_plano": 232,
+              "p_plano": 7,
+              "itens": [
+                {
+                  "alimento": "pao_integral",
+                  "g": 50,
+                  "rotulo": "2 fatias de pão integral"
+                },
+                {
+                  "alimento": "pasta_amendoim",
+                  "g": 10,
+                  "rotulo": "pasta de amendoim (10 g)"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 15,
+                  "rotulo": "mel (15 g)"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "kcal_plano": 265,
+              "p_plano": 4,
+              "itens": [
+                {
+                  "alimento": "granola",
+                  "g": 35
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel (10 g)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pos_treino",
+          "nome": "Café da manhã (pós-bike)",
+          "hora": "07h00",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "kcal_plano": 714,
+              "p_plano": 52,
+              "itens": [
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos (azeite ou antiaderente, sem manteiga)"
+                },
+                {
+                  "alimento": "pao_integral",
+                  "g": 50,
+                  "rotulo": "2 fatias de pão integral"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite (250 ml)"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey (25 g)"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina 5 g"
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional (1 c. sopa)"
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 20
+                },
+                {
+                  "alimento": "mel",
+                  "g": 15,
+                  "rotulo": "mel (1 c. sopa)"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "kcal_plano": 718,
+              "p_plano": 49,
+              "itens": [
+                {
+                  "alimento": "flocao_milho",
+                  "g": 70,
+                  "rotulo": "cuscuz (70 g de flocão)"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos (azeite ou antiaderente, sem manteiga)"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite (250 ml)"
+                },
+                {
+                  "alimento": "mamao",
+                  "g": 150,
+                  "rotulo": "1 fatia de mamão"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey (25 g)"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina 5 g"
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional (1 c. sopa)"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 15,
+                  "rotulo": "mel (1 c. sopa)"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "kcal_plano": 702,
+              "p_plano": 53,
+              "itens": [
+                {
+                  "alimento": "pao_frances",
+                  "g": 60,
+                  "rotulo": "2 pãoes francêses sem miolo"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos (azeite ou antiaderente, sem manteiga)"
+                },
+                {
+                  "alimento": "geleia_diet",
+                  "g": 20,
+                  "rotulo": "geleia diet (1 c. sopa)"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite (250 ml)"
+                },
+                {
+                  "alimento": "morango",
+                  "g": 100,
+                  "rotulo": "morango (100 g)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey (25 g)"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina 5 g"
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional (1 c. sopa)"
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lanche_da_manha",
+          "nome": "Lanche da manhã",
+          "hora": "10h00",
+          "opcional": true,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "kcal_plano": 231,
+              "p_plano": 13,
+              "itens": [
+                {
+                  "alimento": "barra_proteina",
+                  "g": 40,
+                  "rotulo": "1 barrinha de proteína"
+                },
+                {
+                  "alimento": "maca",
+                  "g": 130,
+                  "rotulo": "1 maçã"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "kcal_plano": 244,
+              "p_plano": 20,
+              "itens": [
+                {
+                  "alimento": "iogurte_natural",
+                  "g": 170,
+                  "rotulo": "iogurte natural caseiro (170 g)"
+                },
+                {
+                  "alimento": "granola",
+                  "g": 25
+                },
+                {
+                  "alimento": "whey",
+                  "g": 15,
+                  "rotulo": "whey (15 g)"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "kcal_plano": 215,
+              "p_plano": 8,
+              "itens": [
+                {
+                  "alimento": "pao_integral",
+                  "g": 50,
+                  "rotulo": "2 fatias de pão integral"
+                },
+                {
+                  "alimento": "pasta_amendoim",
+                  "g": 15,
+                  "rotulo": "pasta de amendoim (1 c. sopa)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "almoco",
+          "nome": "Almoço (em casa, feriado)",
+          "hora": "12h00",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "kcal_plano": 639,
+              "p_plano": 54,
+              "itens": [
+                {
+                  "alimento": "carne_bovina_magra",
+                  "g": 140
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 140
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 120
+                },
+                {
+                  "alimento": "salada_verde",
+                  "g": 120
+                },
+                {
+                  "alimento": "azeite",
+                  "g": 5
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "kcal_plano": 655,
+              "p_plano": 64,
+              "itens": [
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 170
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 140
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 120
+                },
+                {
+                  "alimento": "legumes_salteados",
+                  "g": 120
+                },
+                {
+                  "alimento": "azeite",
+                  "g": 5
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "kcal_plano": 618,
+              "p_plano": 66,
+              "itens": [
+                {
+                  "alimento": "tilapia",
+                  "g": 220
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 120
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 100
+                },
+                {
+                  "alimento": "salada_verde",
+                  "g": 120
+                },
+                {
+                  "alimento": "azeite",
+                  "g": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lanche",
+          "nome": "Lanche (chegada em casa)",
+          "hora": "17h30",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "kcal_plano": 364,
+              "p_plano": 40,
+              "itens": [
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 110
+                },
+                {
+                  "alimento": "pao_integral",
+                  "g": 50,
+                  "rotulo": "2 fatias de pão integral"
+                },
+                {
+                  "alimento": "suco_laranja",
+                  "g": 150,
+                  "rotulo": "suco de laranja (150 ml)"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "kcal_plano": 321,
+              "p_plano": 38,
+              "itens": [
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 110
+                },
+                {
+                  "alimento": "pao_frances",
+                  "g": 30,
+                  "rotulo": "1 pão francês sem miolo"
+                },
+                {
+                  "alimento": "morango",
+                  "g": 150,
+                  "rotulo": "suco de morango (150 g de morango)"
+                },
+                {
+                  "alimento": "limao",
+                  "g": 20,
+                  "rotulo": "limão (½)"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "kcal_plano": 338,
+              "p_plano": 32,
+              "itens": [
+                {
+                  "alimento": "iogurte_natural",
+                  "g": 170,
+                  "rotulo": "iogurte natural caseiro (170 g)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 30,
+                  "rotulo": "whey (30 g)"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "castanha_para",
+                  "g": 5,
+                  "rotulo": "1 castanha-do-pará picada"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jantar",
+          "nome": "Jantar",
+          "hora": "20h00",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "kcal_plano": 536,
+              "p_plano": 51,
+              "itens": [
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 140
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 180
+                },
+                {
+                  "alimento": "legumes_salteados",
+                  "g": 150
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "kcal_plano": 586,
+              "p_plano": 33,
+              "itens": [
+                {
+                  "alimento": "ovo",
+                  "g": 200,
+                  "rotulo": "4 ovos (azeite ou antiaderente, sem manteiga)"
+                },
+                {
+                  "alimento": "flocao_milho",
+                  "g": 80
+                },
+                {
+                  "alimento": "salada_verde",
+                  "g": 120
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "kcal_plano": 511,
+              "p_plano": 47,
+              "itens": [
+                {
+                  "alimento": "tilapia",
+                  "g": 170
+                },
+                {
+                  "alimento": "batata_doce",
+                  "g": 300
+                },
+                {
+                  "alimento": "salada_verde",
+                  "g": 120
+                },
+                {
+                  "alimento": "azeite",
+                  "g": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ceia",
+          "nome": "Ceia",
+          "hora": "21h00",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "kcal_plano": 286,
+              "p_plano": 30,
+              "itens": [
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey (25 g)"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite (250 ml)"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana (batida com o leite)"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "kcal_plano": 247,
+              "p_plano": 23,
+              "itens": [
+                {
+                  "alimento": "iogurte_natural",
+                  "g": 170,
+                  "rotulo": "iogurte natural caseiro (170 g)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 20,
+                  "rotulo": "whey (20 g)"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "castanha_para",
+                  "g": 5,
+                  "rotulo": "1 castanha-do-pará picada"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 15,
+                  "rotulo": "mel (1 c. sopa)"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "kcal_plano": 300,
+              "p_plano": 28,
+              "itens": [
+                {
+                  "alimento": "iogurte_natural",
+                  "g": 200,
+                  "rotulo": "iogurte natural caseiro (200 g)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey (25 g)"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }
