@@ -6012,27 +6012,35 @@
         },
         {
           "id": "jantar_pos_corrida",
-          "nome": "Jantar pós-corrida",
+          "nome": "Jantar pós-corrida (macarronada com frango)",
           "hora": "20h00",
           "opcional": false,
           "obrigatorio": false,
           "opcoes": [
             {
               "letra": "A",
-              "kcal_plano": 604,
-              "p_plano": 55,
+              "kcal_plano": 647,
+              "p_plano": 63,
               "itens": [
                 {
                   "alimento": "frango_grelhado",
-                  "g": 150
+                  "g": 150,
+                  "rotulo": "frango em cubos ou desfiado (150 g)"
                 },
                 {
-                  "alimento": "arroz_branco",
-                  "g": 220
+                  "alimento": "macarrao_cozido",
+                  "g": 200,
+                  "rotulo": "macarrão cozido (200 g ≈ 80 g cru)"
                 },
                 {
-                  "alimento": "legumes_salteados",
-                  "g": 150
+                  "alimento": "molho_tomate",
+                  "g": 100,
+                  "rotulo": "molho de tomate (100 g)"
+                },
+                {
+                  "alimento": "parmesao_ralado",
+                  "g": 10,
+                  "rotulo": "parmesão ralado (1 c. sopa)"
                 }
               ]
             },

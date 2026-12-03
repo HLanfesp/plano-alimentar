@@ -534,5 +534,29 @@
     "c": 20.9,
     "g": 20.7,
     "fonte": "Receita do atleta (02/Nov/2026), lote de 800 g: farinha de uva 150 g, cacau 100% 100 g, farinha de amêndoas 150 g, linhaça dourada 100 g, grão-de-bico 150 g, coco 100 g, canela 50 g. Macros ponderados de USDA/TACO (uva: rótulo médio de mercado), carboidrato líquido de fibra (fibra ≈ 29.5 g/100 g)."
+  },
+  "macarrao_cozido": {
+    "nome": "Macarrão comum (espaguete/penne) cozido",
+    "kcal": 158,
+    "p": 5.8,
+    "c": 30.9,
+    "g": 0.9,
+    "fonte": "USDA FoodData Central — pasta, cooked, enriched, without added salt (TACO não traz o macarrão comum cozido)"
+  },
+  "molho_tomate": {
+    "nome": "Molho de tomate tradicional (pronto)",
+    "kcal": 38,
+    "p": 1.4,
+    "c": 7.0,
+    "g": 0.6,
+    "fonte": "Rótulo médio — molho de tomate tradicional pronto (média de mercado entre marcas, não produto específico conferido)"
+  },
+  "parmesao_ralado": {
+    "nome": "Queijo parmesão ralado",
+    "kcal": 453,
+    "p": 35.6,
+    "c": 1.7,
+    "g": 33.5,
+    "fonte": "TACO — queijo, parmesão"
   }
 }

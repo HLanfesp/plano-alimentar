@@ -122,6 +122,14 @@ por["2026-12-02"] = qua
 # ---------- Qui 03 ----------
 qui = copy.deepcopy(dias["qui"])
 qui["rotulo"] = "Quinta 3/12 — 🚴 Bike teste pós-revisão 40' + 🏃 Corrida 35' com 3×3 ritmo de prova"
+# Jantar trocado a pedido dele (03/12): macarronada com frango vira a opção A.
+# Mesma proteína e um pouco mais de carbo, bom na véspera da carga.
+jq = ref(qui, "jantar_pos_corrida")
+jq["opcoes"][0] = opcao("A", [it("frango_grelhado", 150, "frango em cubos ou desfiado (150 g)"),
+                              it("macarrao_cozido", 200, "macarrão cozido (200 g ≈ 80 g cru)"),
+                              it("molho_tomate", 100, "molho de tomate (100 g)"),
+                              it("parmesao_ralado", 10, "parmesão ralado (1 c. sopa)")])
+jq["nome"] = "Jantar pós-corrida (macarronada com frango)"
 qui["meta"] = dict(dias["qui"]["meta"])
 por["2026-12-03"] = qui
 
