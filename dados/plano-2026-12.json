@@ -6155,7 +6155,7 @@
       ]
     },
     "2026-12-04": {
-      "rotulo": "Sexta 4/12 — 🍚 Carga de carbo 1 · Pull leve + 🏊 Lago com companhia · retirar o kit",
+      "rotulo": "Sexta 4/12 — 🍚 Carga de carbo 1 · 🏊 Piscina 1.000 (o lago foi para sábado) · retirar o kit",
       "sessao": "🍚🏊",
       "meta": {
         "kcal": 3330,
@@ -6544,7 +6544,7 @@
         },
         {
           "id": "pre_natacao",
-          "nome": "Pré-lago / pré-natação (1–2 h antes)",
+          "nome": "Pré-natação (1–2 h antes)",
           "hora": "1–2 h antes",
           "opcional": false,
           "obrigatorio": true,
@@ -6785,7 +6785,7 @@
       ]
     },
     "2026-12-05": {
-      "rotulo": "Sábado 5/12 — 🍚 Carga de carbo 2 · ativação 🏊10 + 🚴20 + 🏃10 · jantar cedo",
+      "rotulo": "Sábado 5/12 — 🍚 Carga de carbo 2 · ativação 🏊 lago 15 + 🚴20 + 🏃10 · jantar cedo",
       "sessao": "🍚🏊🚴🏃",
       "meta": {
         "kcal": 3460,
@@ -6877,7 +6877,7 @@
         },
         {
           "id": "durante_o_pedal",
-          "nome": "Durante a ativação (nadar 10 + bike 20 + correr 10)",
+          "nome": "Durante a ativação (lago 15 + bike 20 + correr 10)",
           "hora": "só água + Saltz",
           "opcional": false,
           "obrigatorio": true,

@@ -135,9 +135,9 @@ por["2026-12-03"] = qui
 
 # ---------- Sex 04: carga 1 a ~7 g/kg ----------
 sex = copy.deepcopy(dias["sex"])
-sex["rotulo"] = "Sexta 4/12 — 🍚 Carga de carbo 1 · Pull leve + 🏊 Lago com companhia · retirar o kit"
+sex["rotulo"] = "Sexta 4/12 — 🍚 Carga de carbo 1 · 🏊 Piscina 1.000 (o lago foi para sábado) · retirar o kit"
 pn = ref(sex, "pre_natacao")
-pn["nome"] = "Pré-lago / pré-natação (1–2 h antes)"
+pn["nome"] = "Pré-natação (1–2 h antes)"
 pn["hora"] = "1–2 h antes"
 for o in pn["opcoes"]:
     o["itens"] = [i for i in o["itens"] if i.get("alimento") != "suco_laranja"]
@@ -154,9 +154,9 @@ por["2026-12-04"] = sex
 
 # ---------- Sáb 05: carga 2, jantar cedo e pobre em fibra ----------
 sab = copy.deepcopy(dias["sab"])
-sab["rotulo"] = "Sábado 5/12 — 🍚 Carga de carbo 2 · ativação 🏊10 + 🚴20 + 🏃10 · jantar cedo"
+sab["rotulo"] = "Sábado 5/12 — 🍚 Carga de carbo 2 · ativação 🏊 lago 15 + 🚴20 + 🏃10 · jantar cedo"
 sab["sessao"] = "🍚🏊🚴🏃"
-ref(sab, "durante_o_pedal")["nome"] = "Durante a ativação (nadar 10 + bike 20 + correr 10)"
+ref(sab, "durante_o_pedal")["nome"] = "Durante a ativação (lago 15 + bike 20 + correr 10)"
 jan = ref(sab, "jantar")
 jan["nome"] = "Jantar cedo e pobre em fibra (como na véspera do ensaio)"
 jan["hora"] = "19h00"
