@@ -52,6 +52,8 @@ export function somarPorcao(acc, porcao, qtd) {
 export function somarExtrasDia(acc, dia, extras, combustivel) {
   for (const e of dia.extras || []) somarPorcao(acc, extras[e.id], e.qtd);
   for (const c of dia.combustivel || []) somarPorcao(acc, combustivel[c.id], c.qtd);
+  // Anotações livres: só kcal e proteína (quem anota à mão não sabe o carbo).
+  for (const l of dia.livres || []) somarPorcao(acc, { kcal: l.kcal || 0, p: l.p || 0 }, 1);
   return acc;
 }
 

@@ -49,8 +49,10 @@ for (const { mes, arquivo } of indice.planos) {
       assert.deepStrictEqual([...orfaos], [], `${mes}: ingredientes sem entrada na base: ${[...orfaos]}`);
     });
 
-    test(`[${mes}] quarta e sexta tem pre-natacao obrigatorio`, () => {
-      for (const dia of ['qua','sex']) {
+    // A partir de dez/2026 (Bloco 1 pós-prova) a natação é seg e qua; antes, qua e sex.
+    const DIAS_NATACAO = mes >= '2026-12' ? ['seg','qua'] : ['qua','sex'];
+    test(`[${mes}] dias de natacao (${DIAS_NATACAO.join(' e ')}) tem pre-natacao obrigatorio`, () => {
+      for (const dia of DIAS_NATACAO) {
         const r = plano.dias[dia].refeicoes.find(x => x.nome.includes('Pré-natação'));
         assert.ok(r, `${mes} ${dia}: sem pre-natacao`);
         assert.strictEqual(r.obrigatorio, true, `${mes} ${dia}: pre-natacao deveria ser obrigatoria`);

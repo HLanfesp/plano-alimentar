@@ -60,3 +60,12 @@ test('somarExtrasDia com dia sem nenhum dos dois devolve o acumulador intacto', 
   const total = somarExtrasDia(zero(), dia, extras, combustivel);
   assert.deepStrictEqual(total, zero());
 });
+
+test('somarExtrasDia soma anotacoes livres em kcal e proteina, ignorando as sem numero', () => {
+  const acc = { kcal: 0, p: 0, c: 0 };
+  somarExtrasDia(acc, { extras: [], combustivel: [], livres: [
+    { id: 'a', texto: 'panetone', kcal: 420, p: 8 },
+    { id: 'b', texto: 'só anotação', kcal: null, p: null },
+  ] }, {}, {});
+  assert.deepStrictEqual(acc, { kcal: 420, p: 8, c: 0 });
+});

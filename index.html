@@ -354,6 +354,13 @@ main{padding:16px 16px 0;display:grid;gap:12px}
 .folha h2{font-family:var(--display);font-size:21px;font-weight:700;margin-bottom:4px}
 .folha .dica{font-size:14px;color:var(--tinta2);margin-bottom:14px}
 .folha .lista{display:grid;gap:8px}
+.folha .anotar{background:var(--carta);border:1px dashed var(--linha);border-radius:16px;padding:12px;margin-bottom:14px;display:grid;gap:8px}
+.folha .anotar b{font-family:var(--display);font-size:16px}
+.folha .anotar input{width:100%;min-height:46px;border:1px solid var(--linha);border-radius:12px;padding:0 12px;font:inherit;font-size:16px;background:var(--fundo);color:var(--tinta)}
+.folha .anotar .numeros{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.folha .anotar button{min-height:48px;border:0;border-radius:12px;background:var(--verde-escuro);color:#fff;font-family:var(--display);font-size:16px;font-weight:700}
+.livre{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--fundo);border-radius:14px;padding:10px 12px}
+.remover-livre{min-width:44px;min-height:44px;border:0;border-radius:12px;background:transparent;color:var(--tinta2);font-size:22px}
 .folha .fechar{width:100%;min-height:56px;margin-top:14px;border:0;border-radius:16px;background:var(--tinta);color:#fff;font-family:var(--display);font-size:18px;font-weight:700}
 
 :focus-visible{outline:3px solid var(--verde-escuro);outline-offset:2px}
@@ -378,6 +385,15 @@ main{padding:16px 16px 0;display:grid;gap:12px}
       <h2>Extra</h2>
       <p class="dica">Um toque adiciona ao dia. O que você mais usa fica no topo —
         o número aqui é o <b>total de todos os dias</b>, não o de hoje.</p>
+      <div class="anotar">
+        <b>✏️ Anotar à mão</b>
+        <input id="livre-texto" type="text" maxlength="140" placeholder="Ex.: 2 fatias de panetone" autocomplete="off">
+        <div class="numeros">
+          <input id="livre-kcal" type="text" inputmode="numeric" placeholder="kcal (opcional)" aria-label="kcal (opcional)">
+          <input id="livre-p" type="text" inputmode="numeric" placeholder="proteína g (opcional)" aria-label="Proteína em gramas (opcional)">
+        </div>
+        <button type="button" data-acao="add-livre">Adicionar anotação</button>
+      </div>
       <div class="lista" id="lista-extras"></div>
       <button type="button" class="fechar" data-acao="fechar-extras">Pronto</button>
     </div>

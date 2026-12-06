@@ -15,7 +15,7 @@ function storageFalso() {
 
 test('dia sem registro volta vazio, nunca nulo', () => {
   const a = criarArmazenamento(storageFalso());
-  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: [], extras: [], combustivel: [], perfil: null });
+  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: [], extras: [], combustivel: [], livres: [], perfil: null });
 });
 
 test('marcar e desmarcar um ingrediente', () => {
@@ -162,7 +162,7 @@ test('storage que lanca em getItem devolve dia vazio e avisa', () => {
     key: () => null,
     length: 0,
   }, (_e, op) => avisos.push(op));
-  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: [], extras: [], combustivel: [], perfil: null });
+  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: [], extras: [], combustivel: [], livres: [], perfil: null });
   assert.deepStrictEqual(avisos, ['ler']);
 });
 
@@ -184,7 +184,7 @@ const backup = {
   versao: 1,
   geradoEm: '2026-09-24T21:20:20.968Z',
   dias: {
-    '2026-09-10': { marcados: ['ceia:A:whey_isolado'], extras: [{ id: 'pao_de_queijo', qtd: 2 }], combustivel: [], perfil: null },
+    '2026-09-10': { marcados: ['ceia:A:whey_isolado'], extras: [{ id: 'pao_de_queijo', qtd: 2 }], combustivel: [], livres: [], perfil: null },
     '2026-09-12': { marcados: ['almoco:A:arroz_branco'], extras: [], combustivel: [{ id: 'hora_pedal', qtd: 2 }], perfil: null },
   },
 };
@@ -248,7 +248,7 @@ test('data invalida no backup e ignorada e contada, sem derrubar o resto', () =>
 test('registro incompleto no backup ganha os campos que faltam', () => {
   const a = criarArmazenamento(storageFalso());
   a.importar({ dias: { '2026-09-10': { marcados: ['ceia:A:whey_isolado'] } } });
-  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: ['ceia:A:whey_isolado'], extras: [], combustivel: [], perfil: null });
+  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: ['ceia:A:whey_isolado'], extras: [], combustivel: [], livres: [], perfil: null });
 });
 
 test('falha de gravacao durante o import e relatada, nao escondida', () => {
@@ -260,4 +260,34 @@ test('falha de gravacao durante o import e relatada, nao escondida', () => {
   assert.strictEqual(r.restaurados, 0);
   assert.strictEqual(r.falhas, 2);
   assert.ok(avisos > 0);
+});
+
+// Anotações livres (dez/2026): texto obrigatório, kcal e proteína opcionais.
+test('anotacao livre grava texto e numeros opcionais', () => {
+  const a = criarArmazenamento(storageFalso());
+  assert.strictEqual(a.addLivre('2026-12-24', { texto: '  2 fatias de panetone ', kcal: '420', p: '8,4' }), true);
+  assert.strictEqual(a.addLivre('2026-12-24', { texto: 'café com amigos' }), true);
+  const [l1, l2] = a.lerDia('2026-12-24').livres;
+  assert.strictEqual(l1.texto, '2 fatias de panetone');
+  assert.strictEqual(l1.kcal, 420);
+  assert.strictEqual(l1.p, 8);
+  assert.strictEqual(l2.kcal, null);
+  assert.strictEqual(l2.p, null);
+});
+
+test('anotacao sem texto nao grava', () => {
+  const a = criarArmazenamento(storageFalso());
+  assert.strictEqual(a.addLivre('2026-12-24', { texto: '   ', kcal: 300 }), false);
+  assert.deepStrictEqual(a.lerDia('2026-12-24').livres, []);
+});
+
+test('apagar anotacao so remove a pedida e ela vai no backup', () => {
+  const a = criarArmazenamento(storageFalso());
+  a.addLivre('2026-12-25', { texto: 'ceia de Natal', kcal: 1200 });
+  a.addLivre('2026-12-25', { texto: 'rabanada', kcal: 250 });
+  const [primeira] = a.lerDia('2026-12-25').livres;
+  a.removerLivre('2026-12-25', primeira.id);
+  const livres = a.exportar().dias['2026-12-25'].livres;
+  assert.strictEqual(livres.length, 1);
+  assert.strictEqual(livres[0].texto, 'rabanada');
 });

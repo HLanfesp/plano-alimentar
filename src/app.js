@@ -738,7 +738,18 @@ function linhaContador({
     ${linhaMotivo}`;
 }
 
+function linhaLivre(l) {
+  const numeros = [l.kcal != null ? `${n0(l.kcal)} kcal` : null, l.p != null ? `${n0(l.p)} g P` : null]
+    .filter(Boolean).join(' · ') || 'sem valores — só anotação';
+  return `
+    <div class="livre">
+      <span><span class="nome-dose">✏️ ${esc(l.texto)}</span><br><span class="sublabel">${esc(numeros)}</span></span>
+      <button type="button" class="remover-livre" data-remover-livre="${esc(l.id)}" aria-label="Apagar anotação">×</button>
+    </div>`;
+}
+
 function secaoExtras({ dia }) {
+  const livres = (dia.livres || []).map(linhaLivre).join('');
   const linhas = dia.extras
     .filter(x => dados.extras[x.id])
     .map(x => {
@@ -753,8 +764,8 @@ function secaoExtras({ dia }) {
   return `
     <section class="extras">
       <h3>Extras ${esc(rotuloRelativo(dataAtiva))}</h3>
-      ${linhas
-        ? `<div class="doses">${linhas}</div>`
+      ${linhas || livres
+        ? `<div class="doses">${linhas}${livres}</div>`
         : '<p class="vazio">Nada fora do plano nesta data. Use “+ Extra” se comer algo a mais.</p>'}
     </section>`;
 }
@@ -788,7 +799,7 @@ function renderListaExtras() {
 function aoTocar(evento) {
   const alvo = evento.target.closest(
     '[data-chave],[data-refeicao],[data-dia],[data-dose],[data-remover-dose],' +
-    '[data-extra],[data-remover-extra],[data-navegar],[data-acao],[data-tela],[data-periodo]');
+    '[data-extra],[data-remover-extra],[data-remover-livre],[data-navegar],[data-acao],[data-tela],[data-periodo]');
   if (!alvo) return;
   if (alvo.disabled) return;
   const d = alvo.dataset;
@@ -832,6 +843,7 @@ function aoTocar(evento) {
     arm.addCombustivel(dataAtiva, d.dose);
     return renderizar();
   }
+  if (d.removerLivre) { arm.removerLivre(dataAtiva, d.removerLivre); return renderizar(); }
   if (d.removerExtra) { arm.removerExtra(dataAtiva, d.removerExtra); return renderizar(); }
   if (d.extra) { arm.addExtra(dataAtiva, d.extra); return renderizar(); }
   if (d.acao === 'voltar-hoje') return irPara(HOJE);
@@ -839,6 +851,16 @@ function aoTocar(evento) {
     perfil = calendarioDe(dataAtiva);
     arm.definirPerfil(dataAtiva, null);
     abrirPadrao();
+    return renderizar();
+  }
+  if (d.acao === 'add-livre') {
+    const campo = id => document.getElementById(id);
+    const ok = arm.addLivre(dataAtiva, {
+      texto: campo('livre-texto').value, kcal: campo('livre-kcal').value, p: campo('livre-p').value,
+    });
+    if (!ok) { campo('livre-texto').focus(); return; }
+    for (const id of ['livre-texto', 'livre-kcal', 'livre-p']) campo(id).value = '';
+    el.folha.dataset.aberta = '0';
     return renderizar();
   }
   if (d.acao === 'abrir-extras') { el.folha.dataset.aberta = '1'; return; }

@@ -1,5 +1,15 @@
 const PREFIXO = 'pa:';
-const VAZIO = () => ({ marcados: [], extras: [], combustivel: [], perfil: null });
+// `livres`: anotações escritas à mão (22/11 e 02/12/2026) — o que não está na
+// lista de extras ("2 fatias de panetone", "churrasco no almoço"). kcal e
+// proteína são opcionais: sem número, a linha fica só como registro e não
+// mexe nos totais.
+const VAZIO = () => ({ marcados: [], extras: [], combustivel: [], livres: [], perfil: null });
+
+const numeroOuNulo = v => {
+  if (v === '' || v === null || v === undefined) return null;
+  const n = Number(String(v).replace(',', '.'));
+  return Number.isFinite(n) && n >= 0 ? Math.round(n) : null;
+};
 
 // Uma data de backup só é aceita se for uma data real no formato AAAA-MM-DD.
 function dataValida(iso) {
@@ -93,6 +103,21 @@ export function criarArmazenamento(storage, aoFalhar = () => {}) {
     removerCombustivel(data, id) {
       const dia = ler(data);
       subtrair(dia.combustivel, id);
+      return gravar(data, dia);
+    },
+    // Devolve false sem gravar se o texto vier vazio: anotação sem texto não
+    // diz nada para o nutricionista.
+    addLivre(data, { texto, kcal, p } = {}) {
+      const t = String(texto ?? '').trim().slice(0, 140);
+      if (!t) return false;
+      const dia = ler(data);
+      const id = 'l' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      dia.livres.push({ id, texto: t, kcal: numeroOuNulo(kcal), p: numeroOuNulo(p) });
+      return gravar(data, dia);
+    },
+    removerLivre(data, id) {
+      const dia = ler(data);
+      dia.livres = dia.livres.filter(x => x.id !== id);
       return gravar(data, dia);
     },
     definirPerfil(data, perfil) {

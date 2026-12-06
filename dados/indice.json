@@ -15,6 +15,10 @@
     {
       "mes": "2026-12",
       "arquivo": "dados/plano-2026-12.json"
+    },
+    {
+      "mes": "2027-01",
+      "arquivo": "dados/plano-2027-01.json"
     }
   ]
 }
