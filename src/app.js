@@ -11,6 +11,7 @@ import { criarArmazenamento } from './armazenamento.js';
 import { resumoSemana, janelaDoPeriodo } from './semana.js';
 import { escolherPlano } from './indice.js';
 import { expandirPorData, perfilDoCalendario } from './porData.js';
+import { aplicarTrocas } from './trocas.js';
 
 const CHAVES_DIA = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'];
 const NOME_DIA = {
@@ -26,10 +27,15 @@ const TETO_TRILHO = 1.25;
 // Sinal não-cromático das barras: quem não separa verde de amarelo lê o
 // texto. Redundante com a cor de propósito, como já era nas refeições.
 const SELO_STATUS = {
-  verde: '✓ na meta',
-  amarelo: '↓ baixo',
-  vermelho: '↓↓ muito baixo',
+  verde: 'na meta',
+  amarelo: 'baixo',
+  vermelho: 'muito baixo',
 };
+const TIPOS = ['A', 'B', 'C'];
+const NOME_TIPO = { A: 'leve', B: 'moderado', C: 'longo' };
+const NOME_FRUTA = { banana: 'banana', mamao: 'mamão', melao: 'melão', abacaxi: 'abacaxi', morango: 'morango', maca: 'maçã' };
+// Planos antigos trazem emoji no rótulo; a tela mostra só o texto.
+const semEmoji = t => String(t || '').replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '').replace(/\s{2,}/g, ' ').trim();
 
 const agora = new Date();
 const HOJE = dataISO(agora);
@@ -121,7 +127,7 @@ function somar(acc, macros) {
 const zero = () => ({ kcal: 0, p: 0, c: 0, g: 0 });
 const comestiveis = diaPlano => diaPlano.refeicoes.filter(r => r.tipo !== 'combustivel');
 const linhaCombustivel = diaPlano => diaPlano.refeicoes.find(r => r.tipo === 'combustivel') || null;
-const chaveDe = (refeicao, opcao, item) => chaveIngrediente(refeicao.id, opcao.letra, item.alimento);
+const chaveDe = (refeicao, opcao, item) => chaveIngrediente(refeicao.id, opcao.letra, item.chave || item.alimento);
 
 function minutosDaHora(hora) {
   const m = /^(\d{1,2})h(\d{2})$/.exec(String(hora).trim());
@@ -222,8 +228,8 @@ function refeicaoInicial() {
 // ---------- estado calculado do dia ----------
 
 function calcular() {
-  const diaPlano = planoDe(dataAtiva).dias[perfil];
   const dia = arm.lerDia(dataAtiva);
+  const diaPlano = aplicarTrocas(planoDe(dataAtiva).dias[perfil], dia.trocas, chaveDe);
   const meta = metaDoDia(diaPlano.meta);
   const marcados = new Set(dia.marcados);
   const total = zero();
@@ -410,12 +416,8 @@ function renderSemana() {
         ${semanaMetrica('proteína', mediaP, metaMedia.p, ' g')}
         ${semanaMetrica('carbo', mediaC, metaMedia.c, ' g')}
       </div>
-      <p class="semana-nota">A meta de carbo é <b>derivada</b>: o plano só prescreve kcal e
-        proteína, e o carbo sai do que sobra das kcal depois da proteína e de uma
-        gordura assumida em 25%. Não é número do nutricionista, é conta do app.</p>
-      <p class="semana-nota">Extras e combustível de treino <b>não trazem gordura nos dados</b>,
-        então ficam fora dessa premissa de 25%: num dia de muito extra ou muito pedal, a meta
-        de carbo está um pouco mais frouxa do que a conta sugere.</p>
+      <p class="semana-nota">Nos dias A, B e C a meta de carbo é a do plano. Nos dias antigos
+        (até 20/12) ela era calculada pelo app, com gordura assumida em 25% das kcal.</p>
     </section>
     <section class="semana-cartao">
       <h2>Refeições mais puladas</h2>
@@ -494,27 +496,54 @@ function renderDatas() {
 }
 
 function renderCabecalho({ diaPlano, meta }) {
+  // A data manda no rótulo e no treino; o tipo escolhido manda na letra e na meta.
+  const doDia = planoDe(dataAtiva).dias[calendarioDe(dataAtiva)] || diaPlano;
   const trocado = perfil !== calendarioDe(dataAtiva);
-  el.cabecalho.innerHTML = `
-    <div class="sessao">
-      <span class="emoji" aria-hidden="true">${esc(diaPlano.sessao || '')}</span>
-      <h1>${esc(diaPlano.rotulo)}</h1>
+  const tipo = diaPlano.tipo;
+  const alvos = `<p class="alvos"><span><b class="num">${n0(meta.kcal)}</b> kcal</span>
+      <span><b class="num">${n0(meta.p)}</b> g de proteína</span>
+      <span><b class="num">${n0(meta.c)}</b> g de carbo</span></p>`;
+  const nota = diaPlano.notaDia ? `<p class="nota-dia">${esc(diaPlano.notaDia)}</p>` : '';
+  el.cabecalho.innerHTML = tipo ? `
+    <div class="tipo-dia" data-tipo="${esc(tipo)}">
+      <span class="tipo-letra" aria-hidden="true">${esc(tipo)}</span>
+      <div class="tipo-texto">
+        <p class="tipo-nome">Dia ${esc(NOME_TIPO[tipo] || '')}</p>
+        <h1>${esc(semEmoji(doDia.treino) || semEmoji(doDia.rotulo))}</h1>
+        ${alvos}
+      </div>
     </div>
-    <p class="alvos">Alvo do dia: <b class="num">${n0(meta.kcal)}</b> kcal ·
-      <b class="num">${n0(meta.p)}</b> g de proteína ·
-      <b class="num">${n0(meta.c)}</b> g de carbo <span title="derivado">(derivado)</span></p>
+    ${nota}
+    ${trocado ? `<p class="aviso-perfil">Você trocou para o dia ${esc(tipo)} nesta data.
+         <button type="button" data-acao="soltar-perfil">Voltar ao ${esc(doDia.tipo || 'plano')}</button></p>` : ''}
+  ` : `
+    <div class="sessao"><h1>${esc(semEmoji(diaPlano.rotulo))}</h1></div>
+    ${alvos}
     ${trocado
       ? `<p class="aviso-perfil">Usando o cardápio de ${esc((NOME_DIA[perfil] || 'outro dia').toLowerCase())} neste dia
-           <button type="button" data-acao="soltar-perfil">desfazer</button></p>`
+           <button type="button" data-acao="soltar-perfil">Desfazer</button></p>`
       : ''}
   `;
 }
 
 // Controle 2: "usar este dia como hoje" — troca o cardápio, não a data.
 function renderDias() {
+  const plano = planoDe(dataAtiva);
   const doCalendario = diaDaSemana(dataAtiva);
-  // Data com cardápio próprio: o botão do dia da semana aparece marcado.
   const especial = calendarioDe(dataAtiva) !== doCalendario ? calendarioDe(dataAtiva) : null;
+  const tipoDoDia = especial && plano.dias[especial] ? plano.dias[especial].tipo : null;
+  if (tipoDoDia && TIPOS.every(t => plano.dias[t])) {
+    const atual = plano.dias[perfil] && plano.dias[perfil].tipo;
+    el.dias.innerHTML = `
+      <p class="dias-titulo">Mudou o treino? Troque o tipo do dia.</p>
+      <div class="tipos" role="group" aria-label="Tipo do dia">
+        ${TIPOS.map(t => `
+          <button type="button" data-dia="${t}" aria-pressed="${t === atual}" data-plano="${t === tipoDoDia ? 1 : 0}">
+            <b>${t}</b><span>${NOME_TIPO[t]} · ${n0(plano.dias[t].meta.kcal)}</span>
+          </button>`).join('')}
+      </div>`;
+    return;
+  }
   el.dias.innerHTML = `
     <p class="dias-titulo">Cardápio usado ${esc(rotuloRelativo(dataAtiva))}
       <span>toque se o treino trocou de dia</span></p>
@@ -530,7 +559,7 @@ function renderBarras({ total, meta }) {
   el.barras.innerHTML = [
     barra('kcal', total.kcal, meta.kcal, ''),
     barra('proteína', total.p, meta.p, ' g'),
-    barra('carbo', total.c, meta.c, ' g', 'derivado'),
+    barra('carbo', total.c, meta.c, ' g', meta.cDerivado ? 'derivado' : null),
   ].join('');
 }
 
@@ -571,9 +600,10 @@ function cartaoRefeicao(e, refeicao) {
   const { sub, estado } = e.porRefeicao[refeicao.id];
   const aberta = abertas.has(refeicao.id);
   const naoRegistrada = estado === 'vazia';
-  const ordenadas = naoRegistrada
+  const ordenadas = (naoRegistrada
     ? ordenarOpcoes(refeicao.opcoes, e.restantePorRefeicao, dados.alimentos).map(o => o.opcao)
-    : refeicao.opcoes;
+    : refeicao.opcoes.slice()
+  ).sort((a, b) => (a.ocasional ? 1 : 0) - (b.ocasional ? 1 : 0));
 
   const subtitulo = naoRegistrada
     ? 'nada marcado'
@@ -581,9 +611,10 @@ function cartaoRefeicao(e, refeicao) {
 
   const corpo = aberta ? `
     <div class="corpo">
-      ${naoRegistrada ? `<p class="resumo">${esc(resumoRestante(e.total, e.meta, Math.max(e.restantes, 1)))}</p>` : ''}
+      ${naoRegistrada && refeicao.opcoes.length ? `<p class="resumo">${esc(resumoRestante(e.total, e.meta, Math.max(e.restantes, 1)))}</p>` : ''}
+      ${refeicao.nota ? `<p class="nota">${esc(refeicao.nota)}</p>` : ''}
       ${refeicao.id.startsWith('pre_treino')
-        ? '<p class="nota">Se usar Energy Kick, ele substitui esta refeição — não some os dois.</p>'
+        ? '<p class="nota">Se tomar Energy Kick antes do treino, ele substitui esta refeição. Não some os dois.</p>'
         : ''}
       ${ordenadas.map((opcao, i) => blocoOpcao(e, refeicao, opcao, naoRegistrada && i === 0)).join('')}
     </div>` : '';
@@ -603,7 +634,7 @@ function cartaoRefeicao(e, refeicao) {
 // As etiquetas saem do dado, nunca de regra escrita na interface.
 function etiquetas(refeicao) {
   return [
-    refeicao && refeicao.obrigatorio ? '<span class="tag" data-tipo="obrigatorio">⚠️ obrigatório</span>' : '',
+    refeicao && refeicao.obrigatorio ? '<span class="tag" data-tipo="obrigatorio">obrigatório</span>' : '',
     refeicao && refeicao.opcional ? '<span class="tag">opcional</span>' : '',
   ].join('');
 }
@@ -611,26 +642,33 @@ function etiquetas(refeicao) {
 function blocoOpcao(e, refeicao, opcao, melhor) {
   const itens = opcao.itens.map(item => {
     if (!item.alimento || !dados.alimentos[item.alimento]) {
-      return `<p class="bruto">• ${esc(item.raw || item.alimento || '')}</p>`;
+      return `<p class="bruto">${esc(item.raw || item.alimento || '')}</p>`;
     }
     const chave = chaveDe(refeicao, opcao, item);
     const marcado = e.marcados.has(chave);
-    const nome = item.rotulo || dados.alimentos[item.alimento].nome;
+    const nome = item.rotulo || dados.alimentos[item.alimento].nome.split(' (')[0].toLowerCase();
+    const frutas = item.trocas && item.trocas.length > 1 ? `
+      <div class="frutas" role="group" aria-label="Fruta que você comeu">
+        ${item.trocas.map(t => `<button type="button" data-troca="${esc(chave)}|${esc(t.alimento)}"
+            aria-pressed="${t.alimento === item.alimento}">${esc(NOME_FRUTA[t.alimento] || t.alimento)} <span class="num">${n0(t.g)} g</span></button>`).join('')}
+      </div>` : '';
     return `
       <button type="button" class="ing" data-chave="${esc(chave)}" aria-pressed="${marcado}">
-        <span class="caixa" aria-hidden="true">✓</span>
+        <span class="caixa" aria-hidden="true"></span>
         <span class="texto">${esc(nome)}</span>
         <span class="g num">${esc(gramas(item.g))}</span>
-      </button>`;
+      </button>${frutas}`;
   }).join('');
 
   const planejado = opcao.kcal_plano != null
-    ? `<span>${n0(opcao.kcal_plano)} kcal · ${n0(opcao.p_plano)} g P</span>` : '';
+    ? `<span class="op-macros num">${n0(opcao.kcal_plano)} kcal, ${n0(opcao.p_plano)} g P</span>` : '';
 
   return `
-    <div class="opcao">
-      <h4><span class="letra">${esc(opcao.letra)}</span>${planejado}
-        ${melhor ? '<span class="melhor">melhor agora</span>' : ''}</h4>
+    <div class="opcao" data-ocasional="${opcao.ocasional ? 1 : 0}">
+      <h4><span class="letra">${esc(opcao.letra)}</span>
+        <span class="op-nome">${opcao.nome ? esc(opcao.nome) : `Opção ${esc(opcao.letra)}`}${opcao.ocasional ? ' <em>de vez em quando</em>' : ''}</span>
+        ${planejado}
+        ${melhor ? '<span class="melhor">sugestão</span>' : ''}</h4>
       <div class="itens">${itens}</div>
     </div>`;
 }
@@ -739,11 +777,11 @@ function linhaContador({
 }
 
 function linhaLivre(l) {
-  const numeros = [l.kcal != null ? `${n0(l.kcal)} kcal` : null, l.p != null ? `${n0(l.p)} g P` : null]
+  const numeros = [l.kcal != null ? `${n0(l.kcal)} kcal` : null, l.p != null ? `${n0(l.p)} g P` : null, l.c != null ? `${n0(l.c)} g C` : null]
     .filter(Boolean).join(' · ') || 'sem valores — só anotação';
   return `
     <div class="livre">
-      <span><span class="nome-dose">✏️ ${esc(l.texto)}</span><br><span class="sublabel">${esc(numeros)}</span></span>
+      <span><span class="nome-dose">${esc(l.texto)}</span><br><span class="sublabel">${esc(numeros)}</span></span>
       <button type="button" class="remover-livre" data-remover-livre="${esc(l.id)}" aria-label="Apagar anotação">×</button>
     </div>`;
 }
@@ -794,12 +832,82 @@ function renderListaExtras() {
       </button>`).join('');
 }
 
+// ---------- busca de alimento no + Extra ----------
+// Digita parte do nome, escolhe o alimento, põe os gramas: entra no dia como
+// anotação com kcal, proteína e carbo calculados pela tabela do app.
+let buscaEscolhido = null;
+const semAcento = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+function renderBusca() {
+  const campo = document.getElementById('busca-texto');
+  const lista = document.getElementById('busca-lista');
+  if (!campo || !lista) return;
+  const q = semAcento(campo.value.trim());
+  if (q.length < 2) { lista.innerHTML = ''; return; }
+  const achados = Object.entries(dados.alimentos)
+    .filter(([id, a]) => a.kcal > 0 && semAcento(a.nome).includes(q))
+    .slice(0, 8);
+  lista.innerHTML = achados.length
+    ? achados.map(([id, a]) => `<button type="button" class="busca-item" data-busca-id="${esc(id)}"
+        aria-pressed="${buscaEscolhido === id}">${esc(a.nome)}<span class="num">${n0(a.kcal)} kcal em 100 g</span></button>`).join('')
+    : '<p class="vazio">Nada com esse nome. Use a anotação à mão abaixo.</p>';
+}
+
+function escolherBusca(id) {
+  buscaEscolhido = id;
+  const a = dados.alimentos[id];
+  document.getElementById('busca-escolhido').hidden = false;
+  document.getElementById('busca-nome').textContent = a.nome;
+  const g = document.getElementById('busca-g');
+  if (!g.value) g.value = 100;
+  atualizarPreviaBusca();
+  renderBusca();
+  g.focus();
+  g.select();
+}
+
+function macrosBusca() {
+  const a = buscaEscolhido && dados.alimentos[buscaEscolhido];
+  const g = Number(String(document.getElementById('busca-g').value).replace(',', '.'));
+  if (!a || !(g > 0)) return null;
+  return { g, kcal: a.kcal * g / 100, p: a.p * g / 100, c: a.c * g / 100 };
+}
+
+function atualizarPreviaBusca() {
+  const m = macrosBusca();
+  document.getElementById('busca-previa').textContent = m
+    ? `${n0(m.kcal)} kcal, ${n0(m.p)} g de proteína, ${n0(m.c)} g de carbo` : 'Digite os gramas.';
+}
+
+function adicionarBusca() {
+  const m = macrosBusca();
+  if (!m) { document.getElementById('busca-g').focus(); return; }
+  const a = dados.alimentos[buscaEscolhido];
+  const ok = arm.addLivre(dataAtiva, {
+    texto: `${a.nome.split(' (')[0]}, ${n0(m.g)} g`, kcal: m.kcal, p: m.p, c: m.c, alimento: buscaEscolhido, g: m.g,
+  });
+  if (!ok) return;
+  buscaEscolhido = null;
+  document.getElementById('busca-texto').value = '';
+  document.getElementById('busca-g').value = '';
+  document.getElementById('busca-escolhido').hidden = true;
+  renderBusca();
+  el.folha.dataset.aberta = '0';
+  renderizar();
+}
+
+document.addEventListener('input', ev => {
+  if (ev.target.id === 'busca-texto') renderBusca();
+  if (ev.target.id === 'busca-g') atualizarPreviaBusca();
+});
+
 // ---------- toque ----------
 
 function aoTocar(evento) {
   const alvo = evento.target.closest(
     '[data-chave],[data-refeicao],[data-dia],[data-dose],[data-remover-dose],' +
-    '[data-extra],[data-remover-extra],[data-remover-livre],[data-navegar],[data-acao],[data-tela],[data-periodo]');
+    '[data-extra],[data-remover-extra],[data-remover-livre],[data-navegar],[data-acao],[data-tela],[data-periodo],' +
+    '[data-troca],[data-busca-id]');
   if (!alvo) return;
   if (alvo.disabled) return;
   const d = alvo.dataset;
@@ -827,9 +935,18 @@ function aoTocar(evento) {
     if (destino < limiteTras || destino > HOJE) return;
     return irPara(destino);
   }
+  if (d.troca) {
+    const [chave, alimento] = d.troca.split('|');
+    arm.trocar(dataAtiva, chave, alimento);
+    return renderizar();
+  }
+  if (d.buscaId) { escolherBusca(d.buscaId); return; }
   if (d.dia) {
-    perfil = d.dia;
-    arm.definirPerfil(dataAtiva, perfil);
+    // Tocar no tipo que o plano já previa para a data desfaz a troca.
+    const cal = calendarioDe(dataAtiva);
+    const docal = planoDe(dataAtiva).dias[cal];
+    perfil = docal && docal.tipo === d.dia ? cal : d.dia;
+    arm.definirPerfil(dataAtiva, perfil === cal ? null : perfil);
     abrirPadrao();
     return renderizar();
   }
@@ -863,6 +980,7 @@ function aoTocar(evento) {
     el.folha.dataset.aberta = '0';
     return renderizar();
   }
+  if (d.acao === 'add-busca') return adicionarBusca();
   if (d.acao === 'abrir-extras') { el.folha.dataset.aberta = '1'; return; }
   if (d.acao === 'fechar-extras') { el.folha.dataset.aberta = '0'; return; }
   if (d.acao === 'fechar-falha') { el.falha.hidden = true; return; }

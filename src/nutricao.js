@@ -53,7 +53,7 @@ export function somarExtrasDia(acc, dia, extras, combustivel) {
   for (const e of dia.extras || []) somarPorcao(acc, extras[e.id], e.qtd);
   for (const c of dia.combustivel || []) somarPorcao(acc, combustivel[c.id], c.qtd);
   // Anotações livres: só kcal e proteína (quem anota à mão não sabe o carbo).
-  for (const l of dia.livres || []) somarPorcao(acc, { kcal: l.kcal || 0, p: l.p || 0 }, 1);
+  for (const l of dia.livres || []) somarPorcao(acc, { kcal: l.kcal || 0, p: l.p || 0, c: l.c || 0 }, 1);
   return acc;
 }
 
@@ -101,7 +101,7 @@ function consumidoNaRefeicao(refeicao, marcados, alimentos) {
   const itens = [];
   for (const opcao of refeicao.opcoes) {
     for (const item of resolviveis(opcao, alimentos)) {
-      if (marcados.has(chaveIngrediente(refeicao.id, opcao.letra, item.alimento))) itens.push(item);
+      if (marcados.has(chaveIngrediente(refeicao.id, opcao.letra, item.chave || item.alimento))) itens.push(item);
     }
   }
   return calcularItens(itens, alimentos);
@@ -115,7 +115,7 @@ export function estadoDa(refeicao, marcados, alimentos) {
     if (itens.length === 0) continue;
     let quantos = 0;
     for (const item of itens) {
-      if (marcados.has(chaveIngrediente(refeicao.id, opcao.letra, item.alimento))) quantos += 1;
+      if (marcados.has(chaveIngrediente(refeicao.id, opcao.letra, item.chave || item.alimento))) quantos += 1;
     }
     if (quantos > 0) algum = true;
     if (quantos === itens.length) completa = true;

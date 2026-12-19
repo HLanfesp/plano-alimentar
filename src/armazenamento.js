@@ -3,7 +3,7 @@ const PREFIXO = 'pa:';
 // lista de extras ("2 fatias de panetone", "churrasco no almoço"). kcal e
 // proteína são opcionais: sem número, a linha fica só como registro e não
 // mexe nos totais.
-const VAZIO = () => ({ marcados: [], extras: [], combustivel: [], livres: [], perfil: null });
+const VAZIO = () => ({ marcados: [], extras: [], combustivel: [], livres: [], trocas: {}, perfil: null });
 
 const numeroOuNulo = v => {
   if (v === '' || v === null || v === undefined) return null;
@@ -107,17 +107,27 @@ export function criarArmazenamento(storage, aoFalhar = () => {}) {
     },
     // Devolve false sem gravar se o texto vier vazio: anotação sem texto não
     // diz nada para o nutricionista.
-    addLivre(data, { texto, kcal, p } = {}) {
+    addLivre(data, { texto, kcal, p, c, alimento, g } = {}) {
       const t = String(texto ?? '').trim().slice(0, 140);
       if (!t) return false;
       const dia = ler(data);
       const id = 'l' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-      dia.livres.push({ id, texto: t, kcal: numeroOuNulo(kcal), p: numeroOuNulo(p) });
+      const livre = { id, texto: t, kcal: numeroOuNulo(kcal), p: numeroOuNulo(p) };
+      if (numeroOuNulo(c) != null) livre.c = numeroOuNulo(c);
+      if (alimento && numeroOuNulo(g) != null) { livre.alimento = String(alimento); livre.g = numeroOuNulo(g); }
+      dia.livres.push(livre);
       return gravar(data, dia);
     },
     removerLivre(data, id) {
       const dia = ler(data);
       dia.livres = dia.livres.filter(x => x.id !== id);
+      return gravar(data, dia);
+    },
+    // Fruta escolhida num item com troca. `alimento` nulo volta para a do plano.
+    trocar(data, chave, alimento) {
+      const dia = ler(data);
+      dia.trocas = { ...(dia.trocas || {}) };
+      if (alimento) dia.trocas[chave] = alimento; else delete dia.trocas[chave];
       return gravar(data, dia);
     },
     definirPerfil(data, perfil) {

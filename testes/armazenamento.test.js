@@ -15,7 +15,7 @@ function storageFalso() {
 
 test('dia sem registro volta vazio, nunca nulo', () => {
   const a = criarArmazenamento(storageFalso());
-  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: [], extras: [], combustivel: [], livres: [], perfil: null });
+  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: [], extras: [], combustivel: [], livres: [], trocas: {}, perfil: null });
 });
 
 test('marcar e desmarcar um ingrediente', () => {
@@ -162,7 +162,7 @@ test('storage que lanca em getItem devolve dia vazio e avisa', () => {
     key: () => null,
     length: 0,
   }, (_e, op) => avisos.push(op));
-  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: [], extras: [], combustivel: [], livres: [], perfil: null });
+  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: [], extras: [], combustivel: [], livres: [], trocas: {}, perfil: null });
   assert.deepStrictEqual(avisos, ['ler']);
 });
 
@@ -184,7 +184,7 @@ const backup = {
   versao: 1,
   geradoEm: '2026-09-24T21:20:20.968Z',
   dias: {
-    '2026-09-10': { marcados: ['ceia:A:whey_isolado'], extras: [{ id: 'pao_de_queijo', qtd: 2 }], combustivel: [], livres: [], perfil: null },
+    '2026-09-10': { marcados: ['ceia:A:whey_isolado'], extras: [{ id: 'pao_de_queijo', qtd: 2 }], combustivel: [], livres: [], trocas: {}, perfil: null },
     '2026-09-12': { marcados: ['almoco:A:arroz_branco'], extras: [], combustivel: [{ id: 'hora_pedal', qtd: 2 }], perfil: null },
   },
 };
@@ -248,7 +248,7 @@ test('data invalida no backup e ignorada e contada, sem derrubar o resto', () =>
 test('registro incompleto no backup ganha os campos que faltam', () => {
   const a = criarArmazenamento(storageFalso());
   a.importar({ dias: { '2026-09-10': { marcados: ['ceia:A:whey_isolado'] } } });
-  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: ['ceia:A:whey_isolado'], extras: [], combustivel: [], livres: [], perfil: null });
+  assert.deepStrictEqual(a.lerDia('2026-09-10'), { marcados: ['ceia:A:whey_isolado'], extras: [], combustivel: [], livres: [], trocas: {}, perfil: null });
 });
 
 test('falha de gravacao durante o import e relatada, nao escondida', () => {

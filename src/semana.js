@@ -4,6 +4,7 @@
 // registro entra na conta, não contra o dia real da semana.
 import { calcularItens, chaveIngrediente, estadoDa } from './nutricao.js';
 import { perfilDoCalendario } from './porData.js';
+import { aplicarTrocas } from './trocas.js';
 
 // Janela do resumo: 'semana' = os 7 dias terminando em `hoje`; 'mes' = do
 // dia 1 do mês de `hoje` até `hoje`. Datas locais em AAAA-MM-DD, sem fuso.
@@ -56,7 +57,8 @@ export function resumoSemana(dias, plano, alimentos) {
       : perfilDoCalendario(planoDia, data);
     perfisUsados[data] = perfilUsado;
 
-    const diaPlano = planoDia.dias[perfilUsado];
+    const diaPlano = aplicarTrocas(planoDia.dias[perfilUsado], registro.trocas,
+      (r, o, i) => chaveIngrediente(r.id, o.letra, i.chave || i.alimento));
     if (!diaPlano) continue;
 
     diasContados += 1;
@@ -81,7 +83,7 @@ export function resumoSemana(dias, plano, alimentos) {
       for (const opcao of refeicao.opcoes) {
         for (const item of opcao.itens) {
           if (!item.alimento || !alimentos[item.alimento]) continue;
-          const chave = chaveIngrediente(refeicao.id, opcao.letra, item.alimento);
+          const chave = chaveIngrediente(refeicao.id, opcao.letra, item.chave || item.alimento);
           if (!marcados.has(chave)) continue;
           somar(somaMacros, calcularItens([item], alimentos));
         }

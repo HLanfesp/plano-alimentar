@@ -24,7 +24,11 @@ export function diaDaSemana(iso) {
 export function expandirPorData(plano) {
   if (!plano || !plano.porData) return plano;
   const dias = { ...plano.dias };
-  for (const [iso, dia] of Object.entries(plano.porData)) dias[chaveDaData(iso)] = dia;
+  for (const [iso, dia] of Object.entries(plano.porData)) {
+    // Entrada curta: só aponta para um tipo de dia (A, B ou C) e traz o
+    // rótulo da data. O cardápio vem inteiro do tipo.
+    dias[chaveDaData(iso)] = dia.base && plano.dias[dia.base] ? { ...plano.dias[dia.base], ...dia } : dia;
+  }
   return { ...plano, dias };
 }
 

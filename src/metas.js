@@ -7,6 +7,8 @@ const FRACAO_GORDURA = 0.25;
 export function metaDoDia(metaPlano) {
   const gorduraKcal = metaPlano.kcal * FRACAO_GORDURA;
   const c = Math.round((metaPlano.kcal - metaPlano.p * 4 - gorduraKcal) / 4);
+  // Desde os dias A/B/C (dez/2026) o plano prescreve o carbo; aí vale o do plano.
+  if (metaPlano.c > 0) return { kcal: metaPlano.kcal, p: metaPlano.p, c: metaPlano.c, cDerivado: false };
   return { kcal: metaPlano.kcal, p: metaPlano.p, c, cDerivado: true };
 }
 

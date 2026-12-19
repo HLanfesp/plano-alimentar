@@ -40,8 +40,11 @@ for (const { mes, arquivo } of indice.planos) {
   const plano = ler(arquivo);
   if (!plano.porData) continue;
 
+  const expandido = expandirPorData(plano);
+  const porData = Object.fromEntries(Object.keys(plano.porData).map(iso => [iso, expandido.dias[chaveDaData(iso)]]));
+
   test(`[${mes}] porData: cada data é do próprio mês e tem rótulo, meta e refeições`, () => {
-    for (const [iso, d] of Object.entries(plano.porData)) {
+    for (const [iso, d] of Object.entries(porData)) {
       assert.match(iso, /^\d{4}-\d{2}-\d{2}$/);
       assert.strictEqual(iso.slice(0, 7), mes, `${iso} fora do mês ${mes}`);
       assert.ok(d.rotulo && d.meta && d.meta.kcal > 0 && d.meta.p > 0, `${iso}: rótulo/meta`);
@@ -51,7 +54,7 @@ for (const { mes, arquivo } of indice.planos) {
   });
 
   test(`[${mes}] porData: todo ingrediente resolve e kcal_plano bate com a base`, () => {
-    for (const [iso, d] of Object.entries(plano.porData)) {
+    for (const [iso, d] of Object.entries(porData)) {
       for (const r of d.refeicoes) {
         if (r.tipo === 'combustivel') {
           assert.strictEqual(r.opcoes[0].kcal_plano, null, `${iso}: combustível com kcal`);
@@ -74,6 +77,17 @@ for (const { mes, arquivo } of indice.planos) {
   test(`[${mes}] porData: chave expandida não colide com os dias da semana`, () => {
     const ex = expandirPorData(plano);
     for (const iso of Object.keys(plano.porData)) assert.ok(ex.dias[chaveDaData(iso)]);
-    assert.deepStrictEqual(Object.keys(plano.dias).sort(), ['dom', 'qua', 'qui', 'sab', 'seg', 'sex', 'ter']);
+    for (const k of Object.keys(plano.dias)) assert.ok(/^(seg|ter|qua|qui|sex|sab|dom|A|B|C)$/.test(k), `chave ${k}`);
   });
 }
+
+test('entrada curta com base herda o cardápio do tipo e mantém rótulo e treino da data', () => {
+  const ex = expandirPorData({
+    dias: { A: { tipo: 'A', meta: { kcal: 2700, p: 210 }, refeicoes: [{ id: 'ceia', opcoes: [] }] } },
+    porData: { '2026-12-21': { base: 'A', tipo: 'A', rotulo: 'Segunda 21/12', treino: 'Pernas A' } },
+  });
+  const d = ex.dias['@2026-12-21'];
+  assert.strictEqual(d.meta.kcal, 2700);
+  assert.strictEqual(d.treino, 'Pernas A');
+  assert.strictEqual(d.refeicoes.length, 1);
+});

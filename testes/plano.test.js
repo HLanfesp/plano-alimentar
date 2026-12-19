@@ -18,9 +18,45 @@ const alimentos = JSON.parse(readFileSync('dados/alimentos.json', 'utf8'));
 for (const { mes, arquivo } of indice.planos) {
   const plano = JSON.parse(readFileSync(arquivo, 'utf8'));
 
-  describe(`plano ${mes}`, () => {
+  // Desde 21/12/2026 o plano é por tipo de dia (A, B, C), não por dia da
+  // semana. Dezembro tem os dois (1–20 semana-tipo, 21–31 tipos); janeiro
+  // em diante, só os tipos. As regras da semana-tipo valem onde ela existe.
+  const temSemana = DIAS.every(d => plano.dias[d]);
+  const temTipos = ['A', 'B', 'C'].every(t => plano.dias[t]);
+
+  if (temTipos) describe(`plano ${mes} · dias A/B/C`, () => {
+    test(`[${mes}] A, B e C: ingredientes resolvem e kcal_plano bate com a base`, () => {
+      for (const t of ['A', 'B', 'C']) {
+        for (const r of plano.dias[t].refeicoes) {
+          for (const o of r.opcoes) {
+            let kcal = 0;
+            for (const i of o.itens) {
+              assert.ok(alimentos[i.alimento], `${mes} ${t}: ${i.alimento} sem entrada na base`);
+              assert.ok(i.g > 0);
+              kcal += alimentos[i.alimento].kcal * i.g / 100;
+              for (const tr of i.trocas || []) assert.ok(alimentos[tr.alimento] && tr.g > 0, `${mes} ${t}: troca ${tr.alimento}`);
+            }
+            assert.ok(Math.abs(kcal - o.kcal_plano) <= 2, `${mes} ${t} ${r.id} ${o.letra}`);
+          }
+        }
+      }
+    });
+    test(`[${mes}] a média das opções fica perto da meta de cada tipo e a proteína não muda`, () => {
+      const media = t => plano.dias[t].refeicoes.reduce((s, r) =>
+        s + r.opcoes.reduce((x, o) => x + o.kcal_plano, 0) / Math.max(r.opcoes.length, 1), 0);
+      const p = t => plano.dias[t].refeicoes.reduce((s, r) =>
+        s + r.opcoes.reduce((x, o) => x + o.p_plano, 0) / Math.max(r.opcoes.length, 1), 0);
+      assert.ok(Math.abs(media('A') - 2700) <= 100, `A: ${media('A')}`);
+      assert.ok(Math.abs(media('B') - 3050) <= 100, `B: ${media('B')}`);
+      // C: a meta inclui o Energy Kick (~174 kcal), marcado no combustível.
+      assert.ok(Math.abs(media('C') + 174 - 3450) <= 120, `C: ${media('C')}`);
+      for (const t of ['A', 'B', 'C']) assert.ok(p(t) >= 200 && p(t) <= 235, `${t}: proteína ${p(t)}`);
+    });
+  });
+
+  if (temSemana) describe(`plano ${mes}`, () => {
     test(`[${mes}] o plano tem 7 dias`, () => {
-      assert.deepStrictEqual(Object.keys(plano.dias).sort(), [...DIAS].sort(), `${mes}: dias incompletos`);
+      assert.deepStrictEqual(Object.keys(plano.dias).filter(d => DIAS.includes(d)).sort(), [...DIAS].sort(), `${mes}: dias incompletos`);
     });
 
     test(`[${mes}] o plano tem 49 refeicoes e 147 opcoes`, () => {

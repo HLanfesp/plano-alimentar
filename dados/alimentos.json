@@ -558,5 +558,45 @@
     "c": 1.7,
     "g": 33.5,
     "fonte": "TACO — queijo, parmesão"
+  },
+  "ricota": {
+    "nome": "Ricota",
+    "kcal": 140,
+    "p": 12.6,
+    "c": 3.8,
+    "g": 8.1,
+    "fonte": "TACO"
+  },
+  "batata_inglesa": {
+    "nome": "Batata inglesa cozida",
+    "kcal": 52,
+    "p": 1.2,
+    "c": 11.9,
+    "g": 0.0,
+    "fonte": "TACO"
+  },
+  "wrap_integral": {
+    "nome": "Wrap integral",
+    "kcal": 283,
+    "p": 8.5,
+    "c": 50,
+    "g": 5.5,
+    "fonte": "Rótulo médio de wrap/rap integral — conferir a marca"
+  },
+  "skyr": {
+    "nome": "Skyr natural",
+    "kcal": 60,
+    "p": 10,
+    "c": 4,
+    "g": 0.2,
+    "fonte": "Rótulo médio de skyr natural — conferir a marca"
+  },
+  "melao": {
+    "nome": "Melão",
+    "kcal": 32,
+    "p": 0.7,
+    "c": 7.5,
+    "g": 0.0,
+    "fonte": "TACO (P e C); kcal por Atwater, a TACO dá 29"
   }
 }
