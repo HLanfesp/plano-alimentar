@@ -41,6 +41,12 @@ for (const { mes, arquivo } of indice.planos) {
         }
       }
     });
+    test(`[${mes}] toda opção de pré-treino dos dias A/B/C traz o café`, () => {
+      for (const t of ['A', 'B', 'C']) {
+        const pre = plano.dias[t].refeicoes.find(r => r.id === 'pre_treino');
+        for (const o of pre.opcoes) assert.ok(o.itens.some(i => i.alimento === 'cafe'), `${mes} ${t} ${o.letra}: sem café`);
+      }
+    });
     test(`[${mes}] a média das opções fica perto da meta de cada tipo e a proteína não muda`, () => {
       const media = t => plano.dias[t].refeicoes.reduce((s, r) =>
         s + r.opcoes.reduce((x, o) => x + o.kcal_plano, 0) / Math.max(r.opcoes.length, 1), 0);

@@ -598,5 +598,21 @@
     "c": 7.5,
     "g": 0.0,
     "fonte": "TACO (P e C); kcal por Atwater, a TACO dá 29"
+  },
+  "iogurte_caseiro_desn": {
+    "nome": "Iogurte caseiro coado, leite desnatado",
+    "kcal": 54,
+    "p": 8.5,
+    "c": 4.5,
+    "g": 0.2,
+    "fonte": "Estimativa (22/12/2026): 1 L de leite + 40 g de leite em pó, desnatados, rendendo 500 g coado. Recalcular com o peso do lote"
+  },
+  "iogurte_caseiro_int": {
+    "nome": "Iogurte caseiro coado, leite integral",
+    "kcal": 125,
+    "p": 7.5,
+    "c": 4.5,
+    "g": 8.5,
+    "fonte": "Estimativa (22/12/2026): 1 L de leite + 40 g de leite em pó, integrais, rendendo 500 g coado. Recalcular com o peso do lote"
   }
 }

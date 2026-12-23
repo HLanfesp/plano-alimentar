@@ -4379,6 +4379,11 @@
                   "alimento": "canela",
                   "g": 1,
                   "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -4397,6 +4402,11 @@
                   "alimento": "mel",
                   "g": 15,
                   "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -4441,6 +4451,11 @@
                       "g": 190
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -4485,6 +4500,11 @@
                       "g": 190
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             }
@@ -4763,14 +4783,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com mamão e aveia",
-              "kcal_plano": 279,
-              "p_plano": 17,
+              "nome": "Iogurte caseiro com mamão e aveia",
+              "kcal_plano": 241,
+              "p_plano": 21,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 150,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 150
+                    }
+                  ]
                 },
                 {
                   "alimento": "mamao",
@@ -4840,14 +4874,28 @@
             },
             {
               "letra": "C",
-              "nome": "Skyr com banana e aveia",
-              "kcal_plano": 253,
-              "p_plano": 19,
+              "nome": "Iogurte caseiro com banana e aveia",
+              "kcal_plano": 265,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "skyr",
-                  "g": 160,
-                  "rotulo": "skyr natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "skyr",
+                      "g": 160
+                    }
+                  ]
                 },
                 {
                   "alimento": "banana",
@@ -5323,14 +5371,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com whey e morango",
-              "kcal_plano": 206,
-              "p_plano": 24,
+              "nome": "Iogurte caseiro com whey e morango",
+              "kcal_plano": 198,
+              "p_plano": 30,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 120,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 120
+                    }
+                  ]
                 },
                 {
                   "alimento": "whey",
@@ -5523,6 +5585,11 @@
                   "alimento": "canela",
                   "g": 1,
                   "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -5541,6 +5608,11 @@
                   "alimento": "mel",
                   "g": 15,
                   "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -5585,6 +5657,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -5629,6 +5706,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             }
@@ -5907,14 +5989,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com mamão e aveia",
-              "kcal_plano": 279,
-              "p_plano": 17,
+              "nome": "Iogurte caseiro com mamão e aveia",
+              "kcal_plano": 241,
+              "p_plano": 21,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 150,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 150
+                    }
+                  ]
                 },
                 {
                   "alimento": "mamao",
@@ -5984,14 +6080,28 @@
             },
             {
               "letra": "C",
-              "nome": "Skyr com banana e aveia",
-              "kcal_plano": 253,
-              "p_plano": 19,
+              "nome": "Iogurte caseiro com banana e aveia",
+              "kcal_plano": 265,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "skyr",
-                  "g": 160,
-                  "rotulo": "skyr natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "skyr",
+                      "g": 160
+                    }
+                  ]
                 },
                 {
                   "alimento": "banana",
@@ -6467,14 +6577,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com whey e morango",
-              "kcal_plano": 237,
-              "p_plano": 24,
+              "nome": "Iogurte caseiro com whey e morango",
+              "kcal_plano": 229,
+              "p_plano": 30,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 120,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 120
+                    }
+                  ]
                 },
                 {
                   "alimento": "whey",
@@ -6677,6 +6801,11 @@
                   "alimento": "canela",
                   "g": 1,
                   "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -6695,6 +6824,11 @@
                   "alimento": "mel",
                   "g": 15,
                   "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -6739,6 +6873,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -6783,6 +6922,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             }
@@ -7061,14 +7205,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com mamão e aveia",
-              "kcal_plano": 279,
-              "p_plano": 17,
+              "nome": "Iogurte caseiro com mamão e aveia",
+              "kcal_plano": 241,
+              "p_plano": 21,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 150,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 150
+                    }
+                  ]
                 },
                 {
                   "alimento": "mamao",
@@ -7138,14 +7296,28 @@
             },
             {
               "letra": "C",
-              "nome": "Skyr com banana e aveia",
-              "kcal_plano": 253,
-              "p_plano": 19,
+              "nome": "Iogurte caseiro com banana e aveia",
+              "kcal_plano": 265,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "skyr",
-                  "g": 160,
-                  "rotulo": "skyr natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "skyr",
+                      "g": 160
+                    }
+                  ]
                 },
                 {
                   "alimento": "banana",
@@ -7621,14 +7793,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com whey e morango",
-              "kcal_plano": 237,
-              "p_plano": 24,
+              "nome": "Iogurte caseiro com whey e morango",
+              "kcal_plano": 229,
+              "p_plano": 30,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 120,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 120
+                    }
+                  ]
                 },
                 {
                   "alimento": "whey",
@@ -20416,33 +20602,1179 @@
       ]
     },
     "2026-12-21": {
-      "base": "A",
       "tipo": "A",
+      "nomeTipo": "Dia leve",
       "rotulo": "Segunda 21/12",
-      "treino": "Pernas A"
-    },
-    "2026-12-22": {
-      "base": "B",
-      "tipo": "B",
-      "rotulo": "Terça 22/12",
-      "treino": "Bike 60', Peito A e natação"
-    },
-    "2026-12-23": {
-      "base": "B",
-      "tipo": "B",
-      "rotulo": "Quarta 23/12",
-      "treino": "Costas A, corrida 30' e natação"
-    },
-    "2026-12-24": {
-      "tipo": "B",
-      "nomeTipo": "Dia moderado",
-      "rotulo": "Quinta 24/12",
-      "treino": "Bike 80' e Ombros e Peito B",
+      "treino": "Pernas A",
       "sessao": "",
       "meta": {
-        "kcal": 2800,
-        "p": 190,
-        "c": 380
+        "kcal": 2700,
+        "p": 210,
+        "c": 330
+      },
+      "refeicoes": [
+        {
+          "id": "pre_treino",
+          "nome": "Pré-treino",
+          "hora": "antes",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Banana com aveia",
+              "kcal_plano": 209,
+              "p_plano": 4,
+              "itens": [
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 20,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Pão integral com mel",
+              "kcal_plano": 173,
+              "p_plano": 5,
+              "itens": [
+                {
+                  "alimento": "pao_integral",
+                  "g": 50,
+                  "rotulo": "2 fatias de pão integral"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 15,
+                  "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Tapioca com banana",
+              "kcal_plano": 230,
+              "p_plano": 2,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 40,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Granola com banana",
+              "kcal_plano": 215,
+              "p_plano": 4,
+              "itens": [
+                {
+                  "alimento": "granola",
+                  "g": 30,
+                  "rotulo": "granola"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pos_treino",
+          "nome": "Café da manhã",
+          "hora": "pós-treino",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Vitamina e pão francês com ovos",
+              "kcal_plano": 584,
+              "p_plano": 49,
+              "itens": [
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "morango",
+                  "g": 100,
+                  "rotulo": "morango",
+                  "trocas": [
+                    {
+                      "alimento": "morango",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 30
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 80
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 90
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 60
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 60
+                    }
+                  ]
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional"
+                },
+                {
+                  "alimento": "pao_frances",
+                  "g": 60,
+                  "rotulo": "pão francês sem miolo"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "geleia_diet",
+                  "g": 20,
+                  "rotulo": "geleia diet"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Crepioca de cottage e vitamina de banana",
+              "kcal_plano": 611,
+              "p_plano": 50,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 30,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 50,
+                  "rotulo": "queijo cottage"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Panqueca de aveia e banana com leite",
+              "kcal_plano": 600,
+              "p_plano": 47,
+              "itens": [
+                {
+                  "alimento": "aveia",
+                  "g": 40,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 200,
+                  "rotulo": "leite desnatado (ml)"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Cuscuz com ovos e cottage",
+              "kcal_plano": 591,
+              "p_plano": 51,
+              "itens": [
+                {
+                  "alimento": "flocao_milho",
+                  "g": 60,
+                  "rotulo": "flocão de milho"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 50,
+                  "rotulo": "queijo cottage"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lanche_da_manha",
+          "nome": "Lanche da manhã",
+          "hora": "10h00",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Iogurte grego com mamão e aveia",
+              "kcal_plano": 279,
+              "p_plano": 17,
+              "itens": [
+                {
+                  "alimento": "iogurte_grego",
+                  "g": 150,
+                  "rotulo": "iogurte grego natural"
+                },
+                {
+                  "alimento": "mamao",
+                  "g": 150,
+                  "rotulo": "mamão papaia",
+                  "trocas": [
+                    {
+                      "alimento": "mamao",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 60
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 190
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 120
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 120
+                    }
+                  ]
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 10,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Wrap de frango com cottage",
+              "kcal_plano": 242,
+              "p_plano": 25,
+              "itens": [
+                {
+                  "alimento": "wrap_integral",
+                  "g": 40,
+                  "rotulo": "wrap integral"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 60,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 30,
+                  "rotulo": "queijo cottage"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Skyr com banana e aveia",
+              "kcal_plano": 253,
+              "p_plano": 19,
+              "itens": [
+                {
+                  "alimento": "skyr",
+                  "g": 160,
+                  "rotulo": "skyr natural"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 15,
+                  "rotulo": "aveia em flocos"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Barrinha de proteína e maçã",
+              "kcal_plano": 231,
+              "p_plano": 13,
+              "itens": [
+                {
+                  "alimento": "barra_proteina",
+                  "g": 40,
+                  "rotulo": "barrinha de proteína"
+                },
+                {
+                  "alimento": "maca",
+                  "g": 130,
+                  "rotulo": "maçã",
+                  "trocas": [
+                    {
+                      "alimento": "maca",
+                      "g": 130
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 70
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 170
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 210
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 140
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 230
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "almoco",
+          "nome": "Almoço",
+          "hora": "12h30",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Frango grelhado, arroz e feijão",
+              "kcal_plano": 721,
+              "p_plano": 64,
+              "itens": [
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 170,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 250,
+                  "rotulo": "arroz branco"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 100,
+                  "rotulo": "feijão carioca"
+                },
+                {
+                  "alimento": "azeite",
+                  "g": 5,
+                  "rotulo": "azeite de oliva"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Patinho moído, batata-doce e feijão",
+              "kcal_plano": 697,
+              "p_plano": 61,
+              "itens": [
+                {
+                  "alimento": "patinho_moido",
+                  "g": 150,
+                  "rotulo": "patinho moído cozido"
+                },
+                {
+                  "alimento": "batata_doce",
+                  "g": 300,
+                  "rotulo": "batata doce cozida"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 80,
+                  "rotulo": "feijão carioca"
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 60,
+                  "rotulo": "arroz branco"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Tilápia, mandioca e feijão",
+              "kcal_plano": 689,
+              "p_plano": 58,
+              "itens": [
+                {
+                  "alimento": "tilapia",
+                  "g": 200,
+                  "rotulo": "tilápia grelhada"
+                },
+                {
+                  "alimento": "mandioca",
+                  "g": 250,
+                  "rotulo": "mandioca cozida"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 100,
+                  "rotulo": "feijão carioca"
+                },
+                {
+                  "alimento": "azeite",
+                  "g": 5,
+                  "rotulo": "azeite de oliva"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Bisteca de porco, arroz e feijão",
+              "kcal_plano": 750,
+              "p_plano": 49,
+              "itens": [
+                {
+                  "alimento": "bisteca_porco",
+                  "g": 130,
+                  "rotulo": "bisteca de porco grelhada"
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 250,
+                  "rotulo": "arroz branco"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 100,
+                  "rotulo": "feijão carioca"
+                }
+              ],
+              "ocasional": true
+            },
+            {
+              "letra": "E",
+              "nome": "Macarrão à bolonhesa (fim de semana)",
+              "kcal_plano": 676,
+              "p_plano": 63,
+              "itens": [
+                {
+                  "alimento": "macarrao_cozido",
+                  "g": 200,
+                  "rotulo": "macarrão comum"
+                },
+                {
+                  "alimento": "patinho_moido",
+                  "g": 130,
+                  "rotulo": "patinho moído cozido"
+                },
+                {
+                  "alimento": "molho_tomate",
+                  "g": 80,
+                  "rotulo": "molho de tomate tradicional"
+                },
+                {
+                  "alimento": "parmesao_ralado",
+                  "g": 10,
+                  "rotulo": "queijo parmesão ralado"
+                }
+              ],
+              "ocasional": true
+            }
+          ],
+          "nota": "Salada e legumes à vontade, sem contar."
+        },
+        {
+          "id": "lanche_tarde",
+          "nome": "Lanche da tarde",
+          "hora": "17h30",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Frango grelhado e suco de laranja",
+              "kcal_plano": 258,
+              "p_plano": 32,
+              "itens": [
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 100,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "suco_laranja",
+                  "g": 250,
+                  "rotulo": "suco de laranja (ml)"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Sobremesa de whey com banana",
+              "kcal_plano": 317,
+              "p_plano": 28,
+              "itens": [
+                {
+                  "alimento": "iogurte_natural",
+                  "g": 170,
+                  "rotulo": "iogurte natural integral"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "coco_ralado",
+                  "g": 5,
+                  "rotulo": "coco ralado sem açúcar"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Sanduíche de ovos mexidos com cottage",
+              "kcal_plano": 318,
+              "p_plano": 23,
+              "itens": [
+                {
+                  "alimento": "pao_integral",
+                  "g": 50,
+                  "rotulo": "2 fatias de pão integral"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 50,
+                  "rotulo": "queijo cottage"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Crepioca de frango",
+              "kcal_plano": 303,
+              "p_plano": 31,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 30,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 50,
+                  "rotulo": "1 ovo"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 80,
+                  "rotulo": "frango grelhado"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jantar",
+          "nome": "Jantar",
+          "hora": "19h30",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Omelete de frango com batata",
+              "kcal_plano": 427,
+              "p_plano": 39,
+              "itens": [
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 60,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 30,
+                  "rotulo": "queijo cottage"
+                },
+                {
+                  "alimento": "batata_inglesa",
+                  "g": 300,
+                  "rotulo": "batata inglesa cozida"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Salmão com batata",
+              "kcal_plano": 406,
+              "p_plano": 28,
+              "itens": [
+                {
+                  "alimento": "salmao",
+                  "g": 120,
+                  "rotulo": "salmão grelhado"
+                },
+                {
+                  "alimento": "batata_inglesa",
+                  "g": 300,
+                  "rotulo": "batata inglesa cozida"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Tapioca de frango e queijo",
+              "kcal_plano": 400,
+              "p_plano": 35,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 55,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 100,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "queijo_minas",
+                  "g": 20,
+                  "rotulo": "queijo minas frescal"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Cuscuz com ovos e frango",
+              "kcal_plano": 454,
+              "p_plano": 36,
+              "itens": [
+                {
+                  "alimento": "flocao_milho",
+                  "g": 60,
+                  "rotulo": "flocão de milho"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 60,
+                  "rotulo": "frango grelhado"
+                }
+              ]
+            }
+          ],
+          "nota": "Salada à vontade, sem contar."
+        },
+        {
+          "id": "ceia",
+          "nome": "Ceia",
+          "hora": "21h00",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Iogurte grego com whey e morango",
+              "kcal_plano": 206,
+              "p_plano": 24,
+              "itens": [
+                {
+                  "alimento": "iogurte_grego",
+                  "g": 120,
+                  "rotulo": "iogurte grego natural"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 15,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "morango",
+                  "g": 100,
+                  "rotulo": "morango",
+                  "trocas": [
+                    {
+                      "alimento": "morango",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 30
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 80
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 90
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 60
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 60
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Overnight oats com whey",
+              "kcal_plano": 213,
+              "p_plano": 24,
+              "itens": [
+                {
+                  "alimento": "aveia",
+                  "g": 20,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 150,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 20,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Mingau de aveia com whey",
+              "kcal_plano": 230,
+              "p_plano": 26,
+              "itens": [
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 200,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 20,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 20,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Ricota com torrada e geleia",
+              "kcal_plano": 210,
+              "p_plano": 15,
+              "itens": [
+                {
+                  "alimento": "ricota",
+                  "g": 100,
+                  "rotulo": "ricota"
+                },
+                {
+                  "alimento": "torrada_integral",
+                  "g": 16,
+                  "rotulo": "torrada integral"
+                },
+                {
+                  "alimento": "geleia_diet",
+                  "g": 10,
+                  "rotulo": "geleia diet"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "2026-12-22": {
+      "tipo": "B",
+      "nomeTipo": "Dia moderado",
+      "rotulo": "Terça 22/12",
+      "treino": "Bike 60', Peito A e natação",
+      "sessao": "",
+      "meta": {
+        "kcal": 3050,
+        "p": 210,
+        "c": 410
       },
       "refeicoes": [
         {
@@ -20503,6 +21835,11 @@
                   "alimento": "canela",
                   "g": 1,
                   "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -20521,6 +21858,11 @@
                   "alimento": "mel",
                   "g": 15,
                   "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -20565,6 +21907,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -20609,6 +21956,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             }
@@ -21440,25 +22792,163 @@
         },
         {
           "id": "ceia",
-          "nome": "Ceia de Natal (livre)",
+          "nome": "Ceia",
           "hora": "21h00",
-          "opcional": true,
+          "opcional": false,
           "obrigatorio": false,
-          "opcoes": [],
-          "nota": "Refeição livre: não entra na conta nem na meta do dia."
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Iogurte grego com whey e morango",
+              "kcal_plano": 237,
+              "p_plano": 24,
+              "itens": [
+                {
+                  "alimento": "iogurte_grego",
+                  "g": 120,
+                  "rotulo": "iogurte grego natural"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 15,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "morango",
+                  "g": 100,
+                  "rotulo": "morango",
+                  "trocas": [
+                    {
+                      "alimento": "morango",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 30
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 80
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 90
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 60
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 60
+                    }
+                  ]
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Overnight oats com whey",
+              "kcal_plano": 252,
+              "p_plano": 25,
+              "itens": [
+                {
+                  "alimento": "aveia",
+                  "g": 30,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 150,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 20,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Mingau de aveia com whey",
+              "kcal_plano": 270,
+              "p_plano": 27,
+              "itens": [
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 200,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 30,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 20,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Ricota com torrada e geleia",
+              "kcal_plano": 240,
+              "p_plano": 15,
+              "itens": [
+                {
+                  "alimento": "ricota",
+                  "g": 100,
+                  "rotulo": "ricota"
+                },
+                {
+                  "alimento": "torrada_integral",
+                  "g": 16,
+                  "rotulo": "torrada integral"
+                },
+                {
+                  "alimento": "geleia_diet",
+                  "g": 10,
+                  "rotulo": "geleia diet"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
-    "2026-12-25": {
-      "tipo": "A",
-      "nomeTipo": "Dia leve",
-      "rotulo": "Sexta 25/12",
-      "treino": "Pernas B (opcional)",
+    "2026-12-23": {
+      "tipo": "B",
+      "nomeTipo": "Dia moderado",
+      "rotulo": "Quarta 23/12",
+      "treino": "Costas A, corrida 30' e natação",
       "sessao": "",
       "meta": {
-        "kcal": 1990,
-        "p": 150,
-        "c": 250
+        "kcal": 3050,
+        "p": 210,
+        "c": 410
       },
       "refeicoes": [
         {
@@ -21471,37 +22961,37 @@
             {
               "letra": "A",
               "nome": "Banana com aveia",
-              "kcal_plano": 209,
-              "p_plano": 4,
+              "kcal_plano": 307,
+              "p_plano": 5,
               "itens": [
                 {
                   "alimento": "banana",
-                  "g": 100,
-                  "rotulo": "1 banana",
+                  "g": 200,
+                  "rotulo": "2 bananas",
                   "trocas": [
                     {
                       "alimento": "banana",
-                      "g": 100
-                    },
-                    {
-                      "alimento": "mamao",
-                      "g": 250
-                    },
-                    {
-                      "alimento": "melao",
-                      "g": 310
-                    },
-                    {
-                      "alimento": "abacaxi",
                       "g": 200
                     },
                     {
+                      "alimento": "mamao",
+                      "g": 490
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 610
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 390
+                    },
+                    {
                       "alimento": "morango",
-                      "g": 330
+                      "g": 650
                     },
                     {
                       "alimento": "maca",
-                      "g": 190
+                      "g": 380
                     }
                   ]
                 },
@@ -21519,32 +23009,42 @@
                   "alimento": "canela",
                   "g": 1,
                   "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
             {
               "letra": "B",
               "nome": "Pão integral com mel",
-              "kcal_plano": 173,
-              "p_plano": 5,
+              "kcal_plano": 274,
+              "p_plano": 9,
               "itens": [
                 {
                   "alimento": "pao_integral",
-                  "g": 50,
-                  "rotulo": "2 fatias de pão integral"
+                  "g": 90,
+                  "rotulo": "4 fatias de pão integral"
                 },
                 {
                   "alimento": "mel",
                   "g": 15,
                   "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
             {
               "letra": "C",
               "nome": "Tapioca com banana",
-              "kcal_plano": 230,
-              "p_plano": 2,
+              "kcal_plano": 328,
+              "p_plano": 3,
               "itens": [
                 {
                   "alimento": "goma_tapioca",
@@ -21553,42 +23053,47 @@
                 },
                 {
                   "alimento": "banana",
-                  "g": 100,
-                  "rotulo": "1 banana",
+                  "g": 200,
+                  "rotulo": "2 bananas",
                   "trocas": [
                     {
                       "alimento": "banana",
-                      "g": 100
-                    },
-                    {
-                      "alimento": "mamao",
-                      "g": 250
-                    },
-                    {
-                      "alimento": "melao",
-                      "g": 310
-                    },
-                    {
-                      "alimento": "abacaxi",
                       "g": 200
                     },
                     {
+                      "alimento": "mamao",
+                      "g": 490
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 610
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 390
+                    },
+                    {
                       "alimento": "morango",
-                      "g": 330
+                      "g": 650
                     },
                     {
                       "alimento": "maca",
-                      "g": 190
+                      "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
             {
               "letra": "D",
               "nome": "Granola com banana",
-              "kcal_plano": 215,
-              "p_plano": 4,
+              "kcal_plano": 313,
+              "p_plano": 5,
               "itens": [
                 {
                   "alimento": "granola",
@@ -21597,34 +23102,39 @@
                 },
                 {
                   "alimento": "banana",
-                  "g": 100,
-                  "rotulo": "1 banana",
+                  "g": 200,
+                  "rotulo": "2 bananas",
                   "trocas": [
                     {
                       "alimento": "banana",
-                      "g": 100
-                    },
-                    {
-                      "alimento": "mamao",
-                      "g": 250
-                    },
-                    {
-                      "alimento": "melao",
-                      "g": 310
-                    },
-                    {
-                      "alimento": "abacaxi",
                       "g": 200
                     },
                     {
+                      "alimento": "mamao",
+                      "g": 490
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 610
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 390
+                    },
+                    {
                       "alimento": "morango",
-                      "g": 330
+                      "g": 650
                     },
                     {
                       "alimento": "maca",
-                      "g": 190
+                      "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             }
@@ -22075,12 +23585,150 @@
         },
         {
           "id": "almoco",
-          "nome": "Almoço de Natal (livre)",
+          "nome": "Almoço",
           "hora": "12h30",
-          "opcional": true,
+          "opcional": false,
           "obrigatorio": false,
-          "opcoes": [],
-          "nota": "Refeição livre: não entra na conta nem na meta do dia."
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Frango grelhado, arroz e feijão",
+              "kcal_plano": 849,
+              "p_plano": 66,
+              "itens": [
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 170,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 350,
+                  "rotulo": "arroz branco"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 100,
+                  "rotulo": "feijão carioca"
+                },
+                {
+                  "alimento": "azeite",
+                  "g": 5,
+                  "rotulo": "azeite de oliva"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Patinho moído, batata-doce e feijão",
+              "kcal_plano": 825,
+              "p_plano": 63,
+              "itens": [
+                {
+                  "alimento": "patinho_moido",
+                  "g": 150,
+                  "rotulo": "patinho moído cozido"
+                },
+                {
+                  "alimento": "batata_doce",
+                  "g": 300,
+                  "rotulo": "batata doce cozida"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 80,
+                  "rotulo": "feijão carioca"
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 160,
+                  "rotulo": "arroz branco"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Tilápia, mandioca e feijão",
+              "kcal_plano": 814,
+              "p_plano": 59,
+              "itens": [
+                {
+                  "alimento": "tilapia",
+                  "g": 200,
+                  "rotulo": "tilápia grelhada"
+                },
+                {
+                  "alimento": "mandioca",
+                  "g": 350,
+                  "rotulo": "mandioca cozida"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 100,
+                  "rotulo": "feijão carioca"
+                },
+                {
+                  "alimento": "azeite",
+                  "g": 5,
+                  "rotulo": "azeite de oliva"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Bisteca de porco, arroz e feijão",
+              "kcal_plano": 878,
+              "p_plano": 51,
+              "itens": [
+                {
+                  "alimento": "bisteca_porco",
+                  "g": 130,
+                  "rotulo": "bisteca de porco grelhada"
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 350,
+                  "rotulo": "arroz branco"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 100,
+                  "rotulo": "feijão carioca"
+                }
+              ],
+              "ocasional": true
+            },
+            {
+              "letra": "E",
+              "nome": "Macarrão à bolonhesa (fim de semana)",
+              "kcal_plano": 803,
+              "p_plano": 68,
+              "itens": [
+                {
+                  "alimento": "macarrao_cozido",
+                  "g": 280,
+                  "rotulo": "macarrão comum"
+                },
+                {
+                  "alimento": "patinho_moido",
+                  "g": 130,
+                  "rotulo": "patinho moído cozido"
+                },
+                {
+                  "alimento": "molho_tomate",
+                  "g": 80,
+                  "rotulo": "molho de tomate tradicional"
+                },
+                {
+                  "alimento": "parmesao_ralado",
+                  "g": 10,
+                  "rotulo": "queijo parmesão ralado"
+                }
+              ],
+              "ocasional": true
+            }
+          ],
+          "nota": "Salada e legumes à vontade, sem contar."
         },
         {
           "id": "lanche_tarde",
@@ -22092,8 +23740,8 @@
             {
               "letra": "A",
               "nome": "Frango grelhado e suco de laranja",
-              "kcal_plano": 258,
-              "p_plano": 32,
+              "kcal_plano": 346,
+              "p_plano": 33,
               "itens": [
                 {
                   "alimento": "frango_grelhado",
@@ -22102,7 +23750,7 @@
                 },
                 {
                   "alimento": "suco_laranja",
-                  "g": 250,
+                  "g": 490,
                   "rotulo": "suco de laranja (ml)"
                 }
               ]
@@ -22110,8 +23758,8 @@
             {
               "letra": "B",
               "nome": "Sobremesa de whey com banana",
-              "kcal_plano": 317,
-              "p_plano": 28,
+              "kcal_plano": 415,
+              "p_plano": 29,
               "itens": [
                 {
                   "alimento": "iogurte_natural",
@@ -22130,32 +23778,32 @@
                 },
                 {
                   "alimento": "banana",
-                  "g": 100,
-                  "rotulo": "1 banana",
+                  "g": 200,
+                  "rotulo": "2 bananas",
                   "trocas": [
                     {
                       "alimento": "banana",
-                      "g": 100
-                    },
-                    {
-                      "alimento": "mamao",
-                      "g": 250
-                    },
-                    {
-                      "alimento": "melao",
-                      "g": 310
-                    },
-                    {
-                      "alimento": "abacaxi",
                       "g": 200
                     },
                     {
+                      "alimento": "mamao",
+                      "g": 490
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 610
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 390
+                    },
+                    {
                       "alimento": "morango",
-                      "g": 330
+                      "g": 650
                     },
                     {
                       "alimento": "maca",
-                      "g": 190
+                      "g": 380
                     }
                   ]
                 },
@@ -22169,13 +23817,13 @@
             {
               "letra": "C",
               "nome": "Sanduíche de ovos mexidos com cottage",
-              "kcal_plano": 318,
-              "p_plano": 23,
+              "kcal_plano": 420,
+              "p_plano": 27,
               "itens": [
                 {
                   "alimento": "pao_integral",
-                  "g": 50,
-                  "rotulo": "2 fatias de pão integral"
+                  "g": 90,
+                  "rotulo": "4 fatias de pão integral"
                 },
                 {
                   "alimento": "ovo",
@@ -22192,12 +23840,12 @@
             {
               "letra": "D",
               "nome": "Crepioca de frango",
-              "kcal_plano": 303,
-              "p_plano": 31,
+              "kcal_plano": 386,
+              "p_plano": 32,
               "itens": [
                 {
                   "alimento": "goma_tapioca",
-                  "g": 30,
+                  "g": 55,
                   "rotulo": "goma de tapioca"
                 },
                 {
@@ -22326,7 +23974,7 @@
             {
               "letra": "A",
               "nome": "Iogurte grego com whey e morango",
-              "kcal_plano": 206,
+              "kcal_plano": 237,
               "p_plano": 24,
               "itens": [
                 {
@@ -22369,18 +24017,23 @@
                       "g": 60
                     }
                   ]
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel"
                 }
               ]
             },
             {
               "letra": "B",
               "nome": "Overnight oats com whey",
-              "kcal_plano": 213,
-              "p_plano": 24,
+              "kcal_plano": 252,
+              "p_plano": 25,
               "itens": [
                 {
                   "alimento": "aveia",
-                  "g": 20,
+                  "g": 30,
                   "rotulo": "aveia em flocos"
                 },
                 {
@@ -22403,8 +24056,8 @@
             {
               "letra": "C",
               "nome": "Mingau de aveia com whey",
-              "kcal_plano": 230,
-              "p_plano": 26,
+              "kcal_plano": 270,
+              "p_plano": 27,
               "itens": [
                 {
                   "alimento": "leite_desnatado",
@@ -22413,7 +24066,7 @@
                 },
                 {
                   "alimento": "aveia",
-                  "g": 20,
+                  "g": 30,
                   "rotulo": "aveia em flocos"
                 },
                 {
@@ -22431,7 +24084,7 @@
             {
               "letra": "D",
               "nome": "Ricota com torrada e geleia",
-              "kcal_plano": 210,
+              "kcal_plano": 240,
               "p_plano": 15,
               "itens": [
                 {
@@ -22448,6 +24101,11 @@
                   "alimento": "geleia_diet",
                   "g": 10,
                   "rotulo": "geleia diet"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel"
                 }
               ]
             }
@@ -22455,41 +24113,11 @@
         }
       ]
     },
-    "2026-12-26": {
-      "base": "B",
-      "tipo": "B",
-      "rotulo": "Sábado 26/12",
-      "treino": "Natação e bike 60' (C se fizer Pernas B)"
-    },
-    "2026-12-27": {
-      "base": "A",
-      "tipo": "A",
-      "rotulo": "Domingo 27/12",
-      "treino": "Corrida 40'"
-    },
-    "2026-12-28": {
-      "base": "A",
-      "tipo": "A",
-      "rotulo": "Segunda 28/12",
-      "treino": "Treino da semana: confirmado no domingo"
-    },
-    "2026-12-29": {
-      "base": "B",
-      "tipo": "B",
-      "rotulo": "Terça 29/12",
-      "treino": "Treino da semana: confirmado no domingo"
-    },
-    "2026-12-30": {
-      "base": "B",
-      "tipo": "B",
-      "rotulo": "Quarta 30/12",
-      "treino": "Treino da semana: confirmado no domingo"
-    },
-    "2026-12-31": {
+    "2026-12-24": {
       "tipo": "B",
       "nomeTipo": "Dia moderado",
-      "rotulo": "Quinta 31/12",
-      "treino": "Treino da semana: confirmado no domingo",
+      "rotulo": "Quinta 24/12",
+      "treino": "Bike 80' e Ombros e Peito B",
       "sessao": "",
       "meta": {
         "kcal": 2800,
@@ -22555,6 +24183,11 @@
                   "alimento": "canela",
                   "g": 1,
                   "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -22573,6 +24206,11 @@
                   "alimento": "mel",
                   "g": 15,
                   "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -22617,6 +24255,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -22661,6 +24304,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             }
@@ -22939,14 +24587,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com mamão e aveia",
-              "kcal_plano": 279,
-              "p_plano": 17,
+              "nome": "Iogurte caseiro com mamão e aveia",
+              "kcal_plano": 241,
+              "p_plano": 21,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 150,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 150
+                    }
+                  ]
                 },
                 {
                   "alimento": "mamao",
@@ -23016,14 +24678,2190 @@
             },
             {
               "letra": "C",
-              "nome": "Skyr com banana e aveia",
-              "kcal_plano": 253,
-              "p_plano": 19,
+              "nome": "Iogurte caseiro com banana e aveia",
+              "kcal_plano": 265,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "skyr",
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "skyr",
+                      "g": 160
+                    }
+                  ]
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 15,
+                  "rotulo": "aveia em flocos"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Barrinha de proteína e maçã",
+              "kcal_plano": 231,
+              "p_plano": 13,
+              "itens": [
+                {
+                  "alimento": "barra_proteina",
+                  "g": 40,
+                  "rotulo": "barrinha de proteína"
+                },
+                {
+                  "alimento": "maca",
+                  "g": 130,
+                  "rotulo": "maçã",
+                  "trocas": [
+                    {
+                      "alimento": "maca",
+                      "g": 130
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 70
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 170
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 210
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 140
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 230
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "almoco",
+          "nome": "Almoço",
+          "hora": "12h30",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Frango grelhado, arroz e feijão",
+              "kcal_plano": 849,
+              "p_plano": 66,
+              "itens": [
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 170,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 350,
+                  "rotulo": "arroz branco"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 100,
+                  "rotulo": "feijão carioca"
+                },
+                {
+                  "alimento": "azeite",
+                  "g": 5,
+                  "rotulo": "azeite de oliva"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Patinho moído, batata-doce e feijão",
+              "kcal_plano": 825,
+              "p_plano": 63,
+              "itens": [
+                {
+                  "alimento": "patinho_moido",
+                  "g": 150,
+                  "rotulo": "patinho moído cozido"
+                },
+                {
+                  "alimento": "batata_doce",
+                  "g": 300,
+                  "rotulo": "batata doce cozida"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 80,
+                  "rotulo": "feijão carioca"
+                },
+                {
+                  "alimento": "arroz_branco",
                   "g": 160,
-                  "rotulo": "skyr natural"
+                  "rotulo": "arroz branco"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Tilápia, mandioca e feijão",
+              "kcal_plano": 814,
+              "p_plano": 59,
+              "itens": [
+                {
+                  "alimento": "tilapia",
+                  "g": 200,
+                  "rotulo": "tilápia grelhada"
+                },
+                {
+                  "alimento": "mandioca",
+                  "g": 350,
+                  "rotulo": "mandioca cozida"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 100,
+                  "rotulo": "feijão carioca"
+                },
+                {
+                  "alimento": "azeite",
+                  "g": 5,
+                  "rotulo": "azeite de oliva"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Bisteca de porco, arroz e feijão",
+              "kcal_plano": 878,
+              "p_plano": 51,
+              "itens": [
+                {
+                  "alimento": "bisteca_porco",
+                  "g": 130,
+                  "rotulo": "bisteca de porco grelhada"
+                },
+                {
+                  "alimento": "arroz_branco",
+                  "g": 350,
+                  "rotulo": "arroz branco"
+                },
+                {
+                  "alimento": "feijao",
+                  "g": 100,
+                  "rotulo": "feijão carioca"
+                }
+              ],
+              "ocasional": true
+            },
+            {
+              "letra": "E",
+              "nome": "Macarrão à bolonhesa (fim de semana)",
+              "kcal_plano": 803,
+              "p_plano": 68,
+              "itens": [
+                {
+                  "alimento": "macarrao_cozido",
+                  "g": 280,
+                  "rotulo": "macarrão comum"
+                },
+                {
+                  "alimento": "patinho_moido",
+                  "g": 130,
+                  "rotulo": "patinho moído cozido"
+                },
+                {
+                  "alimento": "molho_tomate",
+                  "g": 80,
+                  "rotulo": "molho de tomate tradicional"
+                },
+                {
+                  "alimento": "parmesao_ralado",
+                  "g": 10,
+                  "rotulo": "queijo parmesão ralado"
+                }
+              ],
+              "ocasional": true
+            }
+          ],
+          "nota": "Salada e legumes à vontade, sem contar."
+        },
+        {
+          "id": "lanche_tarde",
+          "nome": "Lanche da tarde",
+          "hora": "17h30",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Frango grelhado e suco de laranja",
+              "kcal_plano": 346,
+              "p_plano": 33,
+              "itens": [
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 100,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "suco_laranja",
+                  "g": 490,
+                  "rotulo": "suco de laranja (ml)"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Sobremesa de whey com banana",
+              "kcal_plano": 415,
+              "p_plano": 29,
+              "itens": [
+                {
+                  "alimento": "iogurte_natural",
+                  "g": 170,
+                  "rotulo": "iogurte natural integral"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "coco_ralado",
+                  "g": 5,
+                  "rotulo": "coco ralado sem açúcar"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 200,
+                  "rotulo": "2 bananas",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 490
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 610
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 390
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 650
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 380
+                    }
+                  ]
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Sanduíche de ovos mexidos com cottage",
+              "kcal_plano": 420,
+              "p_plano": 27,
+              "itens": [
+                {
+                  "alimento": "pao_integral",
+                  "g": 90,
+                  "rotulo": "4 fatias de pão integral"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 50,
+                  "rotulo": "queijo cottage"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Crepioca de frango",
+              "kcal_plano": 386,
+              "p_plano": 32,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 55,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 50,
+                  "rotulo": "1 ovo"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 80,
+                  "rotulo": "frango grelhado"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jantar",
+          "nome": "Jantar",
+          "hora": "19h30",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Omelete de frango com batata",
+              "kcal_plano": 427,
+              "p_plano": 39,
+              "itens": [
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 60,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 30,
+                  "rotulo": "queijo cottage"
+                },
+                {
+                  "alimento": "batata_inglesa",
+                  "g": 300,
+                  "rotulo": "batata inglesa cozida"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Salmão com batata",
+              "kcal_plano": 406,
+              "p_plano": 28,
+              "itens": [
+                {
+                  "alimento": "salmao",
+                  "g": 120,
+                  "rotulo": "salmão grelhado"
+                },
+                {
+                  "alimento": "batata_inglesa",
+                  "g": 300,
+                  "rotulo": "batata inglesa cozida"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Tapioca de frango e queijo",
+              "kcal_plano": 400,
+              "p_plano": 35,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 55,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 100,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "queijo_minas",
+                  "g": 20,
+                  "rotulo": "queijo minas frescal"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Cuscuz com ovos e frango",
+              "kcal_plano": 454,
+              "p_plano": 36,
+              "itens": [
+                {
+                  "alimento": "flocao_milho",
+                  "g": 60,
+                  "rotulo": "flocão de milho"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 60,
+                  "rotulo": "frango grelhado"
+                }
+              ]
+            }
+          ],
+          "nota": "Salada à vontade, sem contar."
+        },
+        {
+          "id": "ceia",
+          "nome": "Ceia de Natal (livre)",
+          "hora": "21h00",
+          "opcional": true,
+          "obrigatorio": false,
+          "opcoes": [],
+          "nota": "Refeição livre: não entra na conta nem na meta do dia."
+        }
+      ]
+    },
+    "2026-12-25": {
+      "tipo": "A",
+      "nomeTipo": "Dia leve",
+      "rotulo": "Sexta 25/12",
+      "treino": "Pernas B (opcional)",
+      "sessao": "",
+      "meta": {
+        "kcal": 1990,
+        "p": 150,
+        "c": 250
+      },
+      "refeicoes": [
+        {
+          "id": "pre_treino",
+          "nome": "Pré-treino",
+          "hora": "antes",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Banana com aveia",
+              "kcal_plano": 209,
+              "p_plano": 4,
+              "itens": [
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 20,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Pão integral com mel",
+              "kcal_plano": 173,
+              "p_plano": 5,
+              "itens": [
+                {
+                  "alimento": "pao_integral",
+                  "g": 50,
+                  "rotulo": "2 fatias de pão integral"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 15,
+                  "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Tapioca com banana",
+              "kcal_plano": 230,
+              "p_plano": 2,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 40,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Granola com banana",
+              "kcal_plano": 215,
+              "p_plano": 4,
+              "itens": [
+                {
+                  "alimento": "granola",
+                  "g": 30,
+                  "rotulo": "granola"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pos_treino",
+          "nome": "Café da manhã",
+          "hora": "pós-treino",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Vitamina e pão francês com ovos",
+              "kcal_plano": 584,
+              "p_plano": 49,
+              "itens": [
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "morango",
+                  "g": 100,
+                  "rotulo": "morango",
+                  "trocas": [
+                    {
+                      "alimento": "morango",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 30
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 80
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 90
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 60
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 60
+                    }
+                  ]
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional"
+                },
+                {
+                  "alimento": "pao_frances",
+                  "g": 60,
+                  "rotulo": "pão francês sem miolo"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "geleia_diet",
+                  "g": 20,
+                  "rotulo": "geleia diet"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Crepioca de cottage e vitamina de banana",
+              "kcal_plano": 611,
+              "p_plano": 50,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 30,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 50,
+                  "rotulo": "queijo cottage"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Panqueca de aveia e banana com leite",
+              "kcal_plano": 600,
+              "p_plano": 47,
+              "itens": [
+                {
+                  "alimento": "aveia",
+                  "g": 40,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 200,
+                  "rotulo": "leite desnatado (ml)"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Cuscuz com ovos e cottage",
+              "kcal_plano": 591,
+              "p_plano": 51,
+              "itens": [
+                {
+                  "alimento": "flocao_milho",
+                  "g": 60,
+                  "rotulo": "flocão de milho"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 50,
+                  "rotulo": "queijo cottage"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lanche_da_manha",
+          "nome": "Lanche da manhã",
+          "hora": "10h00",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Iogurte caseiro com mamão e aveia",
+              "kcal_plano": 241,
+              "p_plano": 21,
+              "itens": [
+                {
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 150
+                    }
+                  ]
+                },
+                {
+                  "alimento": "mamao",
+                  "g": 150,
+                  "rotulo": "mamão papaia",
+                  "trocas": [
+                    {
+                      "alimento": "mamao",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 60
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 190
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 120
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 120
+                    }
+                  ]
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 10,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Wrap de frango com cottage",
+              "kcal_plano": 242,
+              "p_plano": 25,
+              "itens": [
+                {
+                  "alimento": "wrap_integral",
+                  "g": 40,
+                  "rotulo": "wrap integral"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 60,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 30,
+                  "rotulo": "queijo cottage"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Iogurte caseiro com banana e aveia",
+              "kcal_plano": 265,
+              "p_plano": 20,
+              "itens": [
+                {
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "skyr",
+                      "g": 160
+                    }
+                  ]
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 15,
+                  "rotulo": "aveia em flocos"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Barrinha de proteína e maçã",
+              "kcal_plano": 231,
+              "p_plano": 13,
+              "itens": [
+                {
+                  "alimento": "barra_proteina",
+                  "g": 40,
+                  "rotulo": "barrinha de proteína"
+                },
+                {
+                  "alimento": "maca",
+                  "g": 130,
+                  "rotulo": "maçã",
+                  "trocas": [
+                    {
+                      "alimento": "maca",
+                      "g": 130
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 70
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 170
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 210
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 140
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 230
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "almoco",
+          "nome": "Almoço de Natal (livre)",
+          "hora": "12h30",
+          "opcional": true,
+          "obrigatorio": false,
+          "opcoes": [],
+          "nota": "Refeição livre: não entra na conta nem na meta do dia."
+        },
+        {
+          "id": "lanche_tarde",
+          "nome": "Lanche da tarde",
+          "hora": "17h30",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Frango grelhado e suco de laranja",
+              "kcal_plano": 258,
+              "p_plano": 32,
+              "itens": [
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 100,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "suco_laranja",
+                  "g": 250,
+                  "rotulo": "suco de laranja (ml)"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Sobremesa de whey com banana",
+              "kcal_plano": 317,
+              "p_plano": 28,
+              "itens": [
+                {
+                  "alimento": "iogurte_natural",
+                  "g": 170,
+                  "rotulo": "iogurte natural integral"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "coco_ralado",
+                  "g": 5,
+                  "rotulo": "coco ralado sem açúcar"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Sanduíche de ovos mexidos com cottage",
+              "kcal_plano": 318,
+              "p_plano": 23,
+              "itens": [
+                {
+                  "alimento": "pao_integral",
+                  "g": 50,
+                  "rotulo": "2 fatias de pão integral"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 50,
+                  "rotulo": "queijo cottage"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Crepioca de frango",
+              "kcal_plano": 303,
+              "p_plano": 31,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 30,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 50,
+                  "rotulo": "1 ovo"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 80,
+                  "rotulo": "frango grelhado"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jantar",
+          "nome": "Jantar",
+          "hora": "19h30",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Omelete de frango com batata",
+              "kcal_plano": 427,
+              "p_plano": 39,
+              "itens": [
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 60,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 30,
+                  "rotulo": "queijo cottage"
+                },
+                {
+                  "alimento": "batata_inglesa",
+                  "g": 300,
+                  "rotulo": "batata inglesa cozida"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Salmão com batata",
+              "kcal_plano": 406,
+              "p_plano": 28,
+              "itens": [
+                {
+                  "alimento": "salmao",
+                  "g": 120,
+                  "rotulo": "salmão grelhado"
+                },
+                {
+                  "alimento": "batata_inglesa",
+                  "g": 300,
+                  "rotulo": "batata inglesa cozida"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Tapioca de frango e queijo",
+              "kcal_plano": 400,
+              "p_plano": 35,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 55,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 100,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "queijo_minas",
+                  "g": 20,
+                  "rotulo": "queijo minas frescal"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Cuscuz com ovos e frango",
+              "kcal_plano": 454,
+              "p_plano": 36,
+              "itens": [
+                {
+                  "alimento": "flocao_milho",
+                  "g": 60,
+                  "rotulo": "flocão de milho"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 60,
+                  "rotulo": "frango grelhado"
+                }
+              ]
+            }
+          ],
+          "nota": "Salada à vontade, sem contar."
+        },
+        {
+          "id": "ceia",
+          "nome": "Ceia",
+          "hora": "21h00",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Iogurte caseiro com whey e morango",
+              "kcal_plano": 198,
+              "p_plano": 30,
+              "itens": [
+                {
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 120
+                    }
+                  ]
+                },
+                {
+                  "alimento": "whey",
+                  "g": 15,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "morango",
+                  "g": 100,
+                  "rotulo": "morango",
+                  "trocas": [
+                    {
+                      "alimento": "morango",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 30
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 80
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 90
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 60
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 60
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Overnight oats com whey",
+              "kcal_plano": 213,
+              "p_plano": 24,
+              "itens": [
+                {
+                  "alimento": "aveia",
+                  "g": 20,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 150,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 20,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Mingau de aveia com whey",
+              "kcal_plano": 230,
+              "p_plano": 26,
+              "itens": [
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 200,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 20,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 20,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Ricota com torrada e geleia",
+              "kcal_plano": 210,
+              "p_plano": 15,
+              "itens": [
+                {
+                  "alimento": "ricota",
+                  "g": 100,
+                  "rotulo": "ricota"
+                },
+                {
+                  "alimento": "torrada_integral",
+                  "g": 16,
+                  "rotulo": "torrada integral"
+                },
+                {
+                  "alimento": "geleia_diet",
+                  "g": 10,
+                  "rotulo": "geleia diet"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "2026-12-26": {
+      "base": "B",
+      "tipo": "B",
+      "rotulo": "Sábado 26/12",
+      "treino": "Natação e bike 60' (C se fizer Pernas B)"
+    },
+    "2026-12-27": {
+      "base": "A",
+      "tipo": "A",
+      "rotulo": "Domingo 27/12",
+      "treino": "Corrida 40'"
+    },
+    "2026-12-28": {
+      "base": "A",
+      "tipo": "A",
+      "rotulo": "Segunda 28/12",
+      "treino": "Treino da semana: confirmado no domingo"
+    },
+    "2026-12-29": {
+      "base": "B",
+      "tipo": "B",
+      "rotulo": "Terça 29/12",
+      "treino": "Treino da semana: confirmado no domingo"
+    },
+    "2026-12-30": {
+      "base": "B",
+      "tipo": "B",
+      "rotulo": "Quarta 30/12",
+      "treino": "Treino da semana: confirmado no domingo"
+    },
+    "2026-12-31": {
+      "tipo": "B",
+      "nomeTipo": "Dia moderado",
+      "rotulo": "Quinta 31/12",
+      "treino": "Treino da semana: confirmado no domingo",
+      "sessao": "",
+      "meta": {
+        "kcal": 2800,
+        "p": 190,
+        "c": 380
+      },
+      "refeicoes": [
+        {
+          "id": "pre_treino",
+          "nome": "Pré-treino",
+          "hora": "antes",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Banana com aveia",
+              "kcal_plano": 307,
+              "p_plano": 5,
+              "itens": [
+                {
+                  "alimento": "banana",
+                  "g": 200,
+                  "rotulo": "2 bananas",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 490
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 610
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 390
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 650
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 380
+                    }
+                  ]
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 20,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel"
+                },
+                {
+                  "alimento": "canela",
+                  "g": 1,
+                  "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Pão integral com mel",
+              "kcal_plano": 274,
+              "p_plano": 9,
+              "itens": [
+                {
+                  "alimento": "pao_integral",
+                  "g": 90,
+                  "rotulo": "4 fatias de pão integral"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 15,
+                  "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Tapioca com banana",
+              "kcal_plano": 328,
+              "p_plano": 3,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 40,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 200,
+                  "rotulo": "2 bananas",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 490
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 610
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 390
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 650
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 380
+                    }
+                  ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Granola com banana",
+              "kcal_plano": 313,
+              "p_plano": 5,
+              "itens": [
+                {
+                  "alimento": "granola",
+                  "g": 30,
+                  "rotulo": "granola"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 200,
+                  "rotulo": "2 bananas",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 490
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 610
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 390
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 650
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 380
+                    }
+                  ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pos_treino",
+          "nome": "Café da manhã",
+          "hora": "pós-treino",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Vitamina e pão francês com ovos",
+              "kcal_plano": 584,
+              "p_plano": 49,
+              "itens": [
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "morango",
+                  "g": 100,
+                  "rotulo": "morango",
+                  "trocas": [
+                    {
+                      "alimento": "morango",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 30
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 80
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 90
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 60
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 60
+                    }
+                  ]
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional"
+                },
+                {
+                  "alimento": "pao_frances",
+                  "g": 60,
+                  "rotulo": "pão francês sem miolo"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "geleia_diet",
+                  "g": 20,
+                  "rotulo": "geleia diet"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Crepioca de cottage e vitamina de banana",
+              "kcal_plano": 611,
+              "p_plano": 50,
+              "itens": [
+                {
+                  "alimento": "goma_tapioca",
+                  "g": 30,
+                  "rotulo": "goma de tapioca"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 50,
+                  "rotulo": "queijo cottage"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Panqueca de aveia e banana com leite",
+              "kcal_plano": 600,
+              "p_plano": 47,
+              "itens": [
+                {
+                  "alimento": "aveia",
+                  "g": 40,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "banana",
+                  "g": 100,
+                  "rotulo": "1 banana",
+                  "trocas": [
+                    {
+                      "alimento": "banana",
+                      "g": 100
+                    },
+                    {
+                      "alimento": "mamao",
+                      "g": 250
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 310
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 330
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 190
+                    }
+                  ]
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                },
+                {
+                  "alimento": "mel",
+                  "g": 10,
+                  "rotulo": "mel"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 200,
+                  "rotulo": "leite desnatado (ml)"
+                }
+              ]
+            },
+            {
+              "letra": "D",
+              "nome": "Cuscuz com ovos e cottage",
+              "kcal_plano": 591,
+              "p_plano": 51,
+              "itens": [
+                {
+                  "alimento": "flocao_milho",
+                  "g": 60,
+                  "rotulo": "flocão de milho"
+                },
+                {
+                  "alimento": "ovo",
+                  "g": 100,
+                  "rotulo": "2 ovos"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 50,
+                  "rotulo": "queijo cottage"
+                },
+                {
+                  "alimento": "leite_desnatado",
+                  "g": 250,
+                  "rotulo": "leite desnatado (ml)"
+                },
+                {
+                  "alimento": "whey",
+                  "g": 25,
+                  "rotulo": "whey concentrado"
+                },
+                {
+                  "alimento": "creatina",
+                  "g": 5,
+                  "rotulo": "creatina"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lanche_da_manha",
+          "nome": "Lanche da manhã",
+          "hora": "10h00",
+          "opcional": false,
+          "obrigatorio": false,
+          "opcoes": [
+            {
+              "letra": "A",
+              "nome": "Iogurte caseiro com mamão e aveia",
+              "kcal_plano": 241,
+              "p_plano": 21,
+              "itens": [
+                {
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 150
+                    }
+                  ]
+                },
+                {
+                  "alimento": "mamao",
+                  "g": 150,
+                  "rotulo": "mamão papaia",
+                  "trocas": [
+                    {
+                      "alimento": "mamao",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "banana",
+                      "g": 60
+                    },
+                    {
+                      "alimento": "melao",
+                      "g": 190
+                    },
+                    {
+                      "alimento": "abacaxi",
+                      "g": 120
+                    },
+                    {
+                      "alimento": "morango",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "maca",
+                      "g": 120
+                    }
+                  ]
+                },
+                {
+                  "alimento": "aveia",
+                  "g": 10,
+                  "rotulo": "aveia em flocos"
+                },
+                {
+                  "alimento": "farinha_funcional_nov",
+                  "g": 10,
+                  "rotulo": "farinha funcional"
+                }
+              ]
+            },
+            {
+              "letra": "B",
+              "nome": "Wrap de frango com cottage",
+              "kcal_plano": 242,
+              "p_plano": 25,
+              "itens": [
+                {
+                  "alimento": "wrap_integral",
+                  "g": 40,
+                  "rotulo": "wrap integral"
+                },
+                {
+                  "alimento": "frango_grelhado",
+                  "g": 60,
+                  "rotulo": "frango grelhado"
+                },
+                {
+                  "alimento": "queijo_cottage",
+                  "g": 30,
+                  "rotulo": "queijo cottage"
+                }
+              ]
+            },
+            {
+              "letra": "C",
+              "nome": "Iogurte caseiro com banana e aveia",
+              "kcal_plano": 265,
+              "p_plano": 20,
+              "itens": [
+                {
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "skyr",
+                      "g": 160
+                    }
+                  ]
                 },
                 {
                   "alimento": "banana",

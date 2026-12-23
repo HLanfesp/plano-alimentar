@@ -33,7 +33,8 @@ const SELO_STATUS = {
 };
 const TIPOS = ['A', 'B', 'C'];
 const NOME_TIPO = { A: 'leve', B: 'moderado', C: 'longo' };
-const NOME_FRUTA = { banana: 'banana', mamao: 'mamão', melao: 'melão', abacaxi: 'abacaxi', morango: 'morango', maca: 'maçã' };
+const NOME_FRUTA = {
+  iogurte_caseiro_desn: 'caseiro desnatado', iogurte_caseiro_int: 'caseiro integral', iogurte_grego: 'grego', skyr: 'skyr', banana: 'banana', mamao: 'mamão', melao: 'melão', abacaxi: 'abacaxi', morango: 'morango', maca: 'maçã' };
 // Planos antigos trazem emoji no rótulo; a tela mostra só o texto.
 const semEmoji = t => String(t || '').replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '').replace(/\s{2,}/g, ' ').trim();
 
@@ -648,7 +649,7 @@ function blocoOpcao(e, refeicao, opcao, melhor) {
     const marcado = e.marcados.has(chave);
     const nome = item.rotulo || dados.alimentos[item.alimento].nome.split(' (')[0].toLowerCase();
     const frutas = item.trocas && item.trocas.length > 1 ? `
-      <div class="frutas" role="group" aria-label="Fruta que você comeu">
+      <div class="frutas" role="group" aria-label="O que você comeu">
         ${item.trocas.map(t => `<button type="button" data-troca="${esc(chave)}|${esc(t.alimento)}"
             aria-pressed="${t.alimento === item.alimento}">${esc(NOME_FRUTA[t.alimento] || t.alimento)} <span class="num">${n0(t.g)} g</span></button>`).join('')}
       </div>` : '';

@@ -72,6 +72,11 @@
                   "alimento": "canela",
                   "g": 1,
                   "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -90,6 +95,11 @@
                   "alimento": "mel",
                   "g": 15,
                   "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -134,6 +144,11 @@
                       "g": 190
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -178,6 +193,11 @@
                       "g": 190
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             }
@@ -456,14 +476,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com mamão e aveia",
-              "kcal_plano": 279,
-              "p_plano": 17,
+              "nome": "Iogurte caseiro com mamão e aveia",
+              "kcal_plano": 241,
+              "p_plano": 21,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 150,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 150
+                    }
+                  ]
                 },
                 {
                   "alimento": "mamao",
@@ -533,14 +567,28 @@
             },
             {
               "letra": "C",
-              "nome": "Skyr com banana e aveia",
-              "kcal_plano": 253,
-              "p_plano": 19,
+              "nome": "Iogurte caseiro com banana e aveia",
+              "kcal_plano": 265,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "skyr",
-                  "g": 160,
-                  "rotulo": "skyr natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "skyr",
+                      "g": 160
+                    }
+                  ]
                 },
                 {
                   "alimento": "banana",
@@ -1090,14 +1138,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com whey e morango",
-              "kcal_plano": 206,
-              "p_plano": 24,
+              "nome": "Iogurte caseiro com whey e morango",
+              "kcal_plano": 198,
+              "p_plano": 30,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 120,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 120
+                    }
+                  ]
                 },
                 {
                   "alimento": "whey",
@@ -1290,6 +1352,11 @@
                   "alimento": "canela",
                   "g": 1,
                   "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -1308,6 +1375,11 @@
                   "alimento": "mel",
                   "g": 15,
                   "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -1352,6 +1424,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -1396,6 +1473,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             }
@@ -1674,14 +1756,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com mamão e aveia",
-              "kcal_plano": 279,
-              "p_plano": 17,
+              "nome": "Iogurte caseiro com mamão e aveia",
+              "kcal_plano": 241,
+              "p_plano": 21,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 150,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 150
+                    }
+                  ]
                 },
                 {
                   "alimento": "mamao",
@@ -1751,14 +1847,28 @@
             },
             {
               "letra": "C",
-              "nome": "Skyr com banana e aveia",
-              "kcal_plano": 253,
-              "p_plano": 19,
+              "nome": "Iogurte caseiro com banana e aveia",
+              "kcal_plano": 265,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "skyr",
-                  "g": 160,
-                  "rotulo": "skyr natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "skyr",
+                      "g": 160
+                    }
+                  ]
                 },
                 {
                   "alimento": "banana",
@@ -2308,14 +2418,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com whey e morango",
-              "kcal_plano": 237,
-              "p_plano": 24,
+              "nome": "Iogurte caseiro com whey e morango",
+              "kcal_plano": 229,
+              "p_plano": 30,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 120,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 120
+                    }
+                  ]
                 },
                 {
                   "alimento": "whey",
@@ -2518,6 +2642,11 @@
                   "alimento": "canela",
                   "g": 1,
                   "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -2536,6 +2665,11 @@
                   "alimento": "mel",
                   "g": 15,
                   "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -2580,6 +2714,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -2624,6 +2763,11 @@
                       "g": 380
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             }
@@ -2902,14 +3046,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com mamão e aveia",
-              "kcal_plano": 279,
-              "p_plano": 17,
+              "nome": "Iogurte caseiro com mamão e aveia",
+              "kcal_plano": 241,
+              "p_plano": 21,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 150,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 150
+                    }
+                  ]
                 },
                 {
                   "alimento": "mamao",
@@ -2979,14 +3137,28 @@
             },
             {
               "letra": "C",
-              "nome": "Skyr com banana e aveia",
-              "kcal_plano": 253,
-              "p_plano": 19,
+              "nome": "Iogurte caseiro com banana e aveia",
+              "kcal_plano": 265,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "skyr",
-                  "g": 160,
-                  "rotulo": "skyr natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "skyr",
+                      "g": 160
+                    }
+                  ]
                 },
                 {
                   "alimento": "banana",
@@ -3536,14 +3708,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com whey e morango",
-              "kcal_plano": 237,
-              "p_plano": 24,
+              "nome": "Iogurte caseiro com whey e morango",
+              "kcal_plano": 229,
+              "p_plano": 30,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 120,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 120
+                    }
+                  ]
                 },
                 {
                   "alimento": "whey",
@@ -3749,6 +3935,11 @@
                   "alimento": "canela",
                   "g": 1,
                   "rotulo": "canela a gosto"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -3767,6 +3958,11 @@
                   "alimento": "mel",
                   "g": 15,
                   "rotulo": "mel"
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -3811,6 +4007,11 @@
                       "g": 190
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             },
@@ -3855,6 +4056,11 @@
                       "g": 190
                     }
                   ]
+                },
+                {
+                  "alimento": "cafe",
+                  "g": 50,
+                  "rotulo": "1 xícara de café (sem açúcar)"
                 }
               ]
             }
@@ -4133,14 +4339,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com mamão e aveia",
-              "kcal_plano": 279,
-              "p_plano": 17,
+              "nome": "Iogurte caseiro com mamão e aveia",
+              "kcal_plano": 241,
+              "p_plano": 21,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 150,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 150
+                    }
+                  ]
                 },
                 {
                   "alimento": "mamao",
@@ -4210,14 +4430,28 @@
             },
             {
               "letra": "C",
-              "nome": "Skyr com banana e aveia",
-              "kcal_plano": 253,
-              "p_plano": 19,
+              "nome": "Iogurte caseiro com banana e aveia",
+              "kcal_plano": 265,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "skyr",
-                  "g": 160,
-                  "rotulo": "skyr natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "skyr",
+                      "g": 160
+                    }
+                  ]
                 },
                 {
                   "alimento": "banana",
@@ -4555,14 +4789,28 @@
           "opcoes": [
             {
               "letra": "A",
-              "nome": "Iogurte grego com whey e morango",
-              "kcal_plano": 206,
-              "p_plano": 24,
+              "nome": "Iogurte caseiro com whey e morango",
+              "kcal_plano": 198,
+              "p_plano": 30,
               "itens": [
                 {
-                  "alimento": "iogurte_grego",
-                  "g": 120,
-                  "rotulo": "iogurte grego natural"
+                  "alimento": "iogurte_caseiro_desn",
+                  "g": 200,
+                  "rotulo": "iogurte caseiro coado",
+                  "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_desn",
+                      "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_int",
+                      "g": 150
+                    },
+                    {
+                      "alimento": "iogurte_grego",
+                      "g": 120
+                    }
+                  ]
                 },
                 {
                   "alimento": "whey",
