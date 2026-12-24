@@ -848,8 +848,12 @@ function renderBusca() {
   const achados = Object.entries(dados.alimentos)
     .filter(([id, a]) => a.kcal > 0 && semAcento(a.nome).includes(q))
     .slice(0, 8);
-  lista.innerHTML = achados.length
-    ? achados.map(([id, a]) => `<button type="button" class="busca-item" data-busca-id="${esc(id)}"
+  // Item de 0 kcal (café) não tem conta por gramas: entra como a porção pronta.
+  const prontos = Object.entries(dados.extras)
+    .filter(([, x]) => x.kcal === 0 && semAcento(x.nome).includes(q))
+    .map(([id, x]) => `<button type="button" class="busca-item" data-extra="${esc(id)}">${esc(x.nome)}<span class="num">${esc(x.sublabel)}</span></button>`).join('');
+  lista.innerHTML = achados.length || prontos
+    ? prontos + achados.map(([id, a]) => `<button type="button" class="busca-item" data-busca-id="${esc(id)}"
         aria-pressed="${buscaEscolhido === id}">${esc(a.nome)}<span class="num">${n0(a.kcal)} kcal em 100 g</span></button>`).join('')
     : '<p class="vazio">Nada com esse nome. Use a anotação à mão abaixo.</p>';
 }
@@ -963,7 +967,15 @@ function aoTocar(evento) {
   }
   if (d.removerLivre) { arm.removerLivre(dataAtiva, d.removerLivre); return renderizar(); }
   if (d.removerExtra) { arm.removerExtra(dataAtiva, d.removerExtra); return renderizar(); }
-  if (d.extra) { arm.addExtra(dataAtiva, d.extra); return renderizar(); }
+  if (d.extra) {
+    arm.addExtra(dataAtiva, d.extra);
+    if (alvo.classList.contains('busca-item')) {
+      document.getElementById('busca-texto').value = '';
+      renderBusca();
+      el.folha.dataset.aberta = '0';
+    }
+    return renderizar();
+  }
   if (d.acao === 'voltar-hoje') return irPara(HOJE);
   if (d.acao === 'soltar-perfil') {
     perfil = calendarioDe(dataAtiva);

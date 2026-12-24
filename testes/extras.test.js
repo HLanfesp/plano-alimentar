@@ -40,6 +40,11 @@ test('entram os itens mais marcados nos lanches', () => {
   }
 });
 
+test('cafe sem acucar esta nos extras com esse nome', () => {
+  assert.strictEqual(extras.cafe_xicara.nome, 'Café sem açúcar');
+  assert.strictEqual(extras.cafe_xicara.kcal, 0);
+});
+
 test('itens vindos da base batem com a base na porcao declarada', () => {
   // Porção em gramas declarada no campo `porcao_g` + alimento de origem em `alimento`.
   const derivados = Object.entries(extras).filter(([, e]) => e.alimento);

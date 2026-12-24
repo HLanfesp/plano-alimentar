@@ -127,8 +127,8 @@
     "fonte": "Calculado da base do app: 15 g de 'pasta_amendoim' (Rótulo médio — pasta de amendoim integral (média de mercado entre marcas, não produto específico conferido)). Item que o atleta mais marca nos lanches."
   },
   "cafe_xicara": {
-    "nome": "Café",
-    "sublabel": "xícara 50 ml · sem açúcar",
+    "nome": "Café sem açúcar",
+    "sublabel": "xícara 50 ml",
     "kcal": 0.0,
     "p": 0.0,
     "c": 0.0,
