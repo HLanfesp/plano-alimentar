@@ -65,6 +65,14 @@ NOVOS = {
         "g": 0.0,
         "fonte": "TACO (P e C); kcal por Atwater, a TACO dá 29",
     },
+    "iogurte_caseiro_sem_coar": {
+        "nome": "Iogurte caseiro sem coar",
+        "kcal": 82,
+        "p": 4.4,
+        "c": 6.1,
+        "g": 4.4,
+        "fonte": "Lote de 24/12/2026: 1 L de leite Ninho integral + 3 colheres cheias de leite em pó integral (~40 g, estimado) + 170 g de iogurte natural integral Nestlé = 1.100 g sem coar",
+    },
     "iogurte_caseiro_desn": {
         "nome": "Iogurte caseiro coado, leite desnatado",
         "kcal": 54,
@@ -121,25 +129,35 @@ def trocas_de(alimento, g):
 # O coado entra no lugar do grego e do skyr a partir desta data; antes dela o
 # cardápio fica como estava, para não mexer no que já foi marcado.
 INICIO_CASEIRO = "2026-12-24"
-G_CASEIRO = {"iogurte_caseiro_desn": 200, "iogurte_caseiro_int": 150}
+G_CASEIRO = {
+    "iogurte_caseiro_sem_coar": 170,
+    "iogurte_caseiro_desn": 200,
+    "iogurte_caseiro_int": 150,
+}
+# Ele ainda não coa (24/12): o sem coar é o padrão a partir do dia 25. No dia 24
+# fica o coado como padrão, para não perder o que já foi marcado.
+INICIO_SEM_COAR = "2026-12-25"
+SEM_COAR = "iogurte_caseiro_sem_coar"
+COADO = "iogurte_caseiro_desn"
 
 
-def com_caseiro(onome, itens):
+def com_caseiro(onome, itens, padrao):
     for velho in ("Iogurte grego", "Skyr"):
         onome = onome.replace(velho, "Iogurte caseiro")
     return onome, [
-        ("iogurte_caseiro_desn", G_CASEIRO["iogurte_caseiro_desn"])
+        (padrao, G_CASEIRO[padrao])
         if k in ("iogurte_grego", "skyr")
         else (k, g)
         for k, g in itens
     ]
 
 
-def trocas_iogurte(itens_antes):
+def trocas_iogurte(itens_antes, padrao):
     comprado = [
         {"alimento": k, "g": g} for k, g in itens_antes if k in ("iogurte_grego", "skyr")
     ]
-    return [{"alimento": k, "g": g} for k, g in G_CASEIRO.items()] + comprado
+    ordem = [padrao] + [k for k in G_CASEIRO if k != padrao]
+    return [{"alimento": k, "g": G_CASEIRO[k]} for k in ordem] + comprado
 
 
 # ---------- rótulos ----------
@@ -166,6 +184,8 @@ def rotulo(k, g):
         return "creatina"
     if k == "iogurte_caseiro_desn":
         return "iogurte caseiro coado"
+    if k == SEM_COAR:
+        return "iogurte caseiro sem coar"
     if k == "cafe":
         return "1 xícara de café (sem açúcar)"
     if k == "leite_desnatado":
@@ -509,7 +529,7 @@ def montar_refeicoes(extra, com_rancho, caseiro):
         for j, (onome, itens, ocasional) in enumerate(ops):
             itens_antes = itens
             if caseiro:
-                onome, itens = com_caseiro(onome, itens)
+                onome, itens = com_caseiro(onome, itens, caseiro)
             if ref_id in extra:
                 itens = crescer(itens, ref_id, extra[ref_id])
             m = macros(itens)
@@ -518,8 +538,8 @@ def montar_refeicoes(extra, com_rancho, caseiro):
                 it = {"alimento": k, "g": g, "rotulo": rotulo(k, g)}
                 if k in FRUTAS:
                     it["trocas"] = trocas_de(k, g)
-                if k == "iogurte_caseiro_desn":
-                    it["trocas"] = trocas_iogurte(itens_antes)
+                if k in G_CASEIRO:
+                    it["trocas"] = trocas_iogurte(itens_antes, caseiro)
                 its.append(it)
             op = {
                 "letra": chr(65 + j),
@@ -545,7 +565,7 @@ def montar_refeicoes(extra, com_rancho, caseiro):
     return refs
 
 
-def dia_tipo(tipo, com_rancho, caseiro=True):
+def dia_tipo(tipo, com_rancho, caseiro=SEM_COAR):
     extra = {"A": {}, "B": EXTRA_B, "C": EXTRA_C}[tipo]
     d = {
         "tipo": tipo,
@@ -605,14 +625,18 @@ def entrada_data(iso, dias):
         )
     rot = f"{DIA_PT[d.weekday()]} {d.day:02d}/{d.month:02d}"
     if iso < INICIO_CASEIRO:
-        dia = dia_tipo(tipo, com_rancho=False, caseiro=False)
+        dia = dia_tipo(tipo, com_rancho=False, caseiro=None)
         dia.update({"rotulo": rot, "treino": treino})
         return dia
     if iso not in LIVRES:
         return {"base": tipo, "tipo": tipo, "rotulo": rot, "treino": treino}
     # Refeição livre: sai da conta e da meta (registrar como "fora do plano").
     ref_id, nome = LIVRES[iso]
-    dia = copy.deepcopy(dias[tipo])
+    dia = (
+        dia_tipo(tipo, com_rancho=False, caseiro=COADO)
+        if iso < INICIO_SEM_COAR
+        else copy.deepcopy(dias[tipo])
+    )
     dia.update({"tipo": tipo, "rotulo": rot, "treino": treino})
     alvo = next(r for r in dia["refeicoes"] if r["id"] == ref_id)
     n = len(alvo["opcoes"])

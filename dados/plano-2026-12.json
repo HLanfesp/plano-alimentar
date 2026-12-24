@@ -4784,14 +4784,18 @@
             {
               "letra": "A",
               "nome": "Iogurte caseiro com mamão e aveia",
-              "kcal_plano": 241,
-              "p_plano": 21,
+              "kcal_plano": 273,
+              "p_plano": 11,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -4875,14 +4879,18 @@
             {
               "letra": "C",
               "nome": "Iogurte caseiro com banana e aveia",
-              "kcal_plano": 265,
-              "p_plano": 20,
+              "kcal_plano": 296,
+              "p_plano": 11,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -5372,14 +5380,18 @@
             {
               "letra": "A",
               "nome": "Iogurte caseiro com whey e morango",
-              "kcal_plano": 198,
-              "p_plano": 30,
+              "kcal_plano": 229,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -5990,14 +6002,18 @@
             {
               "letra": "A",
               "nome": "Iogurte caseiro com mamão e aveia",
-              "kcal_plano": 241,
-              "p_plano": 21,
+              "kcal_plano": 273,
+              "p_plano": 11,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -6081,14 +6097,18 @@
             {
               "letra": "C",
               "nome": "Iogurte caseiro com banana e aveia",
-              "kcal_plano": 265,
-              "p_plano": 20,
+              "kcal_plano": 296,
+              "p_plano": 11,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -6578,14 +6598,18 @@
             {
               "letra": "A",
               "nome": "Iogurte caseiro com whey e morango",
-              "kcal_plano": 229,
-              "p_plano": 30,
+              "kcal_plano": 260,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -7206,14 +7230,18 @@
             {
               "letra": "A",
               "nome": "Iogurte caseiro com mamão e aveia",
-              "kcal_plano": 241,
-              "p_plano": 21,
+              "kcal_plano": 273,
+              "p_plano": 11,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -7297,14 +7325,18 @@
             {
               "letra": "C",
               "nome": "Iogurte caseiro com banana e aveia",
-              "kcal_plano": 265,
-              "p_plano": 20,
+              "kcal_plano": 296,
+              "p_plano": 11,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -7794,14 +7826,18 @@
             {
               "letra": "A",
               "nome": "Iogurte caseiro com whey e morango",
-              "kcal_plano": 229,
-              "p_plano": 30,
+              "kcal_plano": 260,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -24601,6 +24637,10 @@
                       "g": 200
                     },
                     {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
+                    {
                       "alimento": "iogurte_caseiro_int",
                       "g": 150
                     },
@@ -24690,6 +24730,10 @@
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
+                    },
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
                     },
                     {
                       "alimento": "iogurte_caseiro_int",
@@ -25652,14 +25696,18 @@
             {
               "letra": "A",
               "nome": "Iogurte caseiro com mamão e aveia",
-              "kcal_plano": 241,
-              "p_plano": 21,
+              "kcal_plano": 273,
+              "p_plano": 11,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -25743,14 +25791,18 @@
             {
               "letra": "C",
               "nome": "Iogurte caseiro com banana e aveia",
-              "kcal_plano": 265,
-              "p_plano": 20,
+              "kcal_plano": 296,
+              "p_plano": 11,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -26102,14 +26154,18 @@
             {
               "letra": "A",
               "nome": "Iogurte caseiro com whey e morango",
-              "kcal_plano": 198,
-              "p_plano": 30,
+              "kcal_plano": 229,
+              "p_plano": 20,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -26282,7 +26338,7 @@
       "treino": "Treino da semana: confirmado no domingo",
       "sessao": "",
       "meta": {
-        "kcal": 2800,
+        "kcal": 2790,
         "p": 190,
         "c": 380
       },
@@ -26750,14 +26806,18 @@
             {
               "letra": "A",
               "nome": "Iogurte caseiro com mamão e aveia",
-              "kcal_plano": 241,
-              "p_plano": 21,
+              "kcal_plano": 273,
+              "p_plano": 11,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200
@@ -26841,14 +26901,18 @@
             {
               "letra": "C",
               "nome": "Iogurte caseiro com banana e aveia",
-              "kcal_plano": 265,
-              "p_plano": 20,
+              "kcal_plano": 296,
+              "p_plano": 11,
               "itens": [
                 {
-                  "alimento": "iogurte_caseiro_desn",
-                  "g": 200,
-                  "rotulo": "iogurte caseiro coado",
+                  "alimento": "iogurte_caseiro_sem_coar",
+                  "g": 170,
+                  "rotulo": "iogurte caseiro sem coar",
                   "trocas": [
+                    {
+                      "alimento": "iogurte_caseiro_sem_coar",
+                      "g": 170
+                    },
                     {
                       "alimento": "iogurte_caseiro_desn",
                       "g": 200

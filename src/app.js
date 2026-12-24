@@ -34,7 +34,7 @@ const SELO_STATUS = {
 const TIPOS = ['A', 'B', 'C'];
 const NOME_TIPO = { A: 'leve', B: 'moderado', C: 'longo' };
 const NOME_FRUTA = {
-  iogurte_caseiro_desn: 'caseiro desnatado', iogurte_caseiro_int: 'caseiro integral', iogurte_grego: 'grego', skyr: 'skyr', banana: 'banana', mamao: 'mamão', melao: 'melão', abacaxi: 'abacaxi', morango: 'morango', maca: 'maçã' };
+  iogurte_caseiro_sem_coar: 'caseiro sem coar', iogurte_caseiro_desn: 'coado desnatado', iogurte_caseiro_int: 'coado integral', iogurte_grego: 'grego', skyr: 'skyr', banana: 'banana', mamao: 'mamão', melao: 'melão', abacaxi: 'abacaxi', morango: 'morango', maca: 'maçã' };
 // Planos antigos trazem emoji no rótulo; a tela mostra só o texto.
 const semEmoji = t => String(t || '').replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '').replace(/\s{2,}/g, ' ').trim();
 

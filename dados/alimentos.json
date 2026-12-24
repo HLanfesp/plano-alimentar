@@ -614,5 +614,13 @@
     "c": 4.5,
     "g": 8.5,
     "fonte": "Estimativa (22/12/2026): 1 L de leite + 40 g de leite em pó, integrais, rendendo 500 g coado. Recalcular com o peso do lote"
+  },
+  "iogurte_caseiro_sem_coar": {
+    "nome": "Iogurte caseiro sem coar",
+    "kcal": 82,
+    "p": 4.4,
+    "c": 6.1,
+    "g": 4.4,
+    "fonte": "Lote de 24/12/2026: 1 L de leite Ninho integral + 3 colheres cheias de leite em pó integral (~40 g, estimado) + 170 g de iogurte natural integral Nestlé = 1.100 g sem coar"
   }
 }
